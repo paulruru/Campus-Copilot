@@ -4,6 +4,12 @@
 
 Campus Copilot V5 is a local Chrome side-panel prototype with two modes: a consented conversational AAU Student Guide and a read-only Semester Planner. This handoff preserves the current implementation and its limitations; it does not claim live AAU or paid-model validation.
 
+## GitHub migration
+
+- The private repository `https://github.com/paulruru/Campus-Copilot` is created on branch `main`; the local `main` branch tracks `origin/main`.
+- Source, configuration templates, local knowledge, all three curriculum PDFs, generated curriculum indexes, tests, fixtures, and documentation are pushed. `.env`, browser/student state, dependencies, backups, caches, and generated builds are excluded.
+- GitHub's remote `main` was verified against local `HEAD`, and the required curriculum and handoff paths were confirmed in the remote tree.
+
 ## Completed features
 
 - The Student Guide understands conversational input through one configured `gpt-6-luna` Responses API request per message after one-time saved consent. It uses local AAU guide facts and structured curriculum evidence as grounding, supports English/German/Russian fallbacks, and does not ask for approval on every answer.
