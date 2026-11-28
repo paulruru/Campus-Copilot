@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-28T14:23:09.691Z",
+  "documents": [
+    {
+      "id": "fe1db5264b4a23fa181c",
+      "indexFile": "docs/dmcc.b0b962936ab7.json",
+      "filename": "dmcc.pdf",
+      "relativePath": "dmcc.pdf",
+      "sha256": "b0b962936ab7ea06aba56427bd233e945495c9ce414831d1edca00837a7bcfdf",
+      "metadataHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parserVersion": 7,
+      "pageCount": 25,
+      "programmeKey": "dmcc",
+      "programmeName": "Digital Media, Culture, and Communication",
+      "programmeCode": "UL 033 594",
+      "curriculumVersion": "25W.1",
+      "effectiveDate": "2025-10-01",
+      "validFromYear": 2025,
+      "degreeEcts": 180
+    },
+    {
+      "id": "260725f6f32aab0c79f0",
+      "indexFile": "docs/ibec.e5c126e2a2f0.json",
+      "filename": "ibec.pdf",
+      "relativePath": "ibec.pdf",
+      "sha256": "e5c126e2a2f0b8383007e4458f4154a63db45cb8d07eabaf1d5529d80dd8258e",
+      "metadataHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parserVersion": 7,
+      "pageCount": 17,
+      "programmeKey": "ibec",
+      "programmeName": "International Business and Economics",
+      "programmeCode": "UL 033 516",
+      "curriculumVersion": "24W.2",
+      "effectiveDate": "2024-10-01",
+      "validFromYear": 2024,
+      "degreeEcts": 180
+    },
+    {
+      "id": "92fd3a31c3de533023a0",
+      "indexFile": "docs/robotics-ai.e0a67dafad07.json",
+      "filename": "robotics-ai.pdf",
+      "relativePath": "robotics-ai.pdf",
+      "sha256": "e0a67dafad073501346626423e83760c4acf5ec69d20389a9bb73ef4fa4b5a81",
+      "metadataHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parserVersion": 7,
+      "pageCount": 14,
+      "programmeKey": "rai",
+      "programmeName": "Robotics and Artificial Intelligence",
+      "programmeCode": "UL 033 295",
+      "curriculumVersion": "22W.2",
+      "effectiveDate": "2022-10-01",
+      "validFromYear": 2022,
+      "degreeEcts": 180
+    }
+  ]
+}

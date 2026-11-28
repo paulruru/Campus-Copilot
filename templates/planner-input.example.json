@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "programme": "",
+  "curriculumVersion": "",
+  "semester": "",
+  "completedCourseIds": [],
+  "registeredCourseIds": [],
+  "courses": [],
+  "preferences": {
+    "targetEcts": 30,
+    "minimizeGaps": true
+  }
+}

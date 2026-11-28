@@ -1,0 +1,13 @@
+{
+  "defaults": { "targetEcts": 30, "targetIsSoft": true, "avoidConflicts": true, "prioritizeUnfinishedMandatory": true, "requiredDataMustBeVerified": true },
+  "rules": [
+    { "id": "actual-offering", "text": "Only schedule courses with offerings and session times collected for the selected semester. If future offerings are unpublished, present an academic plan without invented dates or times." },
+    { "id": "components", "text": "Represent required components separately. For a required component with alternative groups, choose exactly one compatible alternative." },
+    { "id": "credits", "text": "Do not count failed courses as completed. Keep preparatory and supplementary achievements separate unless the curriculum confirms they count." },
+    { "id": "eligibility", "text": "Unknown eligibility or prerequisite status is not proof of eligibility. Mark the result preliminary or omit the course from the optimized schedule." },
+    { "id": "curriculum-version", "text": "Use the student's applicable programme and curriculum version. Do not transfer requirements across programmes or assume equivalence between curriculum versions." },
+    { "id": "hard-soft", "text": "Explicit unavailable days, times, and course exclusions are hard constraints. Preferences such as a desired day off or approximate ECTS target are soft unless the student says they are mandatory." },
+    { "id": "manual-registration", "text": "Show the student course identifiers, official course type, selected group, ECTS, and source. The student must complete registration manually." },
+    { "id": "no-state-changes", "text": "Never register or deregister a course or exam, change an account setting, submit a form, or reveal credentials." }
+  ]
+}

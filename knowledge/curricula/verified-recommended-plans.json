@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "description": "Manually checked against the actual recommended-plan tables in the supplied PDFs. Recommendations are not presented as binding requirements; course requirement category is recorded separately.",
+  "programmes": {
+    "rai": {
+      "name": "Robotics and Artificial Intelligence",
+      "curriculumVersion": "22W.2",
+      "effectiveDate": "2022-10-01",
+      "amendmentEffectiveDate": "2026-10-01",
+      "source": "robotics-ai.pdf",
+      "planPages": [13, 14],
+      "requirementPages": [8, 9, 10],
+      "applicabilityPages": [1, 12],
+      "recommendation": "Unverbindlicher empfohlener Studienverlauf",
+      "applicabilityNote": "Version 22W.2 applies to students who began from winter semester 2022/23. The PDF states that its non-structural 2026 amendment applies to all students from 2026-10-01. The plan table is expressly non-binding.",
+      "sourceNotes": [
+        "The appendix labels Introduction to Robotics as 1.3; the required-course table on page 8 identifies it as 1.4. The appendix labels Introduction to Artificial Intelligence II as 4.1; page 8 identifies it as 4.2. Course titles and ECTS are retained, and these two appendix identifiers are flagged rather than silently corrected.",
+        "ECTS totals below reproduce the appendix's printed sums, including elective choices and free electives. They are not a claim that every elective row is mandatory."
+      ],
+      "semesters": [
+        { "semester": 1, "printedTotalEcts": 30, "page": 13, "courses": [
+          { "position": "1.1", "title": "Introduction to the Robotics and Artificial Intelligence Program (StEOP)", "type": "VI", "components": [{"type":"VI","ects":0.5}], "ects":0.5, "requirement": "mandatory", "prerequisite": "StEOP course; the curriculum's StEOP provisions apply." },
+          { "position": "1.2", "title": "Physics for Engineers: Kinematics, Dynamics and Thermodynamics (StEOP)", "type": "VI", "components": [{"type":"VI","ects":6}], "ects":6, "requirement": "mandatory", "prerequisite": "StEOP course; the curriculum's StEOP provisions apply." },
+          { "position": "1.3 (appendix; see note)", "title": "Introduction to Robotics", "type": "VO", "components": [{"type":"VO","ects":3}], "ects":3, "requirement": "mandatory" },
+          { "position": "2.1", "title": "Analysis 1 for Engineers", "type": "VO + UE", "components": [{"type":"VO","ects":7.5},{"type":"UE","ects":3}], "ects":10.5, "requirement": "mandatory" },
+          { "position": "3.1", "title": "Introduction to Structured and Object-Based Programming (StEOP)", "type": "VO + UE", "components": [{"type":"VO","ects":2},{"type":"UE","ects":4}], "ects":6, "requirement": "mandatory", "prerequisite": "StEOP course; the curriculum's StEOP provisions apply." },
+          { "position": "4.4", "title": "Responsible Robotics & AI: Ethics, Governance and Society", "type": "VI", "components": [{"type":"VI","ects":4}], "ects":4, "requirement": "mandatory" }
+        ]},
+        { "semester": 2, "printedTotalEcts": 31, "page": 13, "courses": [
+          { "position": "1.3", "title": "Physics for Engineers: Electricity and Magnetism", "type": "VO + KS", "components": [{"type":"VO","ects":4},{"type":"KS","ects":2}], "ects":6, "requirement": "mandatory" },
+          { "position": "2.4", "title": "Linear Algebra for Engineers", "type": "VO + UE", "components": [{"type":"VO","ects":3},{"type":"UE","ects":2}], "ects":5, "requirement": "mandatory" },
+          { "position": "2.3", "title": "Analysis 2 for Engineers", "type": "VO + UE", "components": [{"type":"VO","ects":5},{"type":"UE","ects":3}], "ects":8, "requirement": "mandatory" },
+          { "position": "3.3", "title": "Algorithms and Data Structures", "type": "VO + UE", "components": [{"type":"VO","ects":2},{"type":"UE","ects":4}], "ects":6, "requirement": "mandatory" },
+          { "position": "5.1", "title": "Design of Digital Circuits", "type": "VO + KS", "components": [{"type":"VO","ects":3},{"type":"KS","ects":3}], "ects":6, "requirement": "mandatory" }
+        ]},
+        { "semester": 3, "printedTotalEcts": 29.5, "page": 13, "courses": [
+          { "position": "2.5", "title": "Stochastics for Engineers", "type": "VI", "components": [{"type":"VI","ects":4.5}], "ects":4.5, "requirement": "mandatory" },
+          { "position": "4.1", "title": "Introduction to Artificial Intelligence I", "type": "VI", "components": [{"type":"VI","ects":3}], "ects":3, "requirement": "mandatory" },
+          { "position": "5.2", "title": "Circuit Engineering", "type": "VO + KS", "components": [{"type":"VO","ects":3},{"type":"KS","ects":3}], "ects":6, "requirement": "mandatory" },
+          { "position": "5.3", "title": "System Theory", "type": "VO + KS", "components": [{"type":"VO","ects":3},{"type":"KS","ects":3}], "ects":6, "requirement": "mandatory" },
+          { "position": "5.4", "title": "Communication Systems Engineering", "type": "VO + KS", "components": [{"type":"VO","ects":3},{"type":"KS","ects":3}], "ects":6, "requirement": "mandatory" },
+          { "position": "7.1", "title": "Labs (two lab courses)", "type": "KS", "components": [{"type":"KS","ects":2},{"type":"KS","ects":2}], "ects":4, "requirement": "elective", "prerequisite": "Choose lab courses from the offerings specified for bound elective 7; check each LV card." }
+        ]},
+        { "semester": 4, "printedTotalEcts": 31.5, "page": 13, "courses": [
+          { "position": "3.4", "title": "Operating Systems and Computer Networks", "type": "VO + UE", "components": [{"type":"VO","ects":2},{"type":"UE","ects":4}], "ects":6, "requirement": "mandatory" },
+          { "position": "4.1 (appendix; see note)", "title": "Introduction to Artificial Intelligence II", "type": "VI", "components": [{"type":"VI","ects":3}], "ects":3, "requirement": "mandatory" },
+          { "position": "4.5", "title": "Symbolic AI & Logic", "type": "VI", "components": [{"type":"VI","ects":4}], "ects":4, "requirement": "mandatory" },
+          { "position": "4.6", "title": "Statistical Learning", "type": "VI", "components": [{"type":"VI","ects":4.5}], "ects":4.5, "requirement": "mandatory" },
+          { "position": "5.6", "title": "Control Engineering", "type": "VO + KS", "components": [{"type":"VO","ects":3},{"type":"KS","ects":3}], "ects":6, "requirement": "mandatory" },
+          { "position": "7.1", "title": "Labs (two lab courses)", "type": "KS", "components": [{"type":"KS","ects":2},{"type":"KS","ects":2}], "ects":4, "requirement": "elective", "prerequisite": "Choose lab courses from the offerings specified for bound elective 7; check each LV card." },
+          { "position": "8.x", "title": "Specialization", "type": "elective module", "components": [], "ects":4, "requirement": "elective", "prerequisite": "Choose from the curriculum's specialization options under bound elective 8." }
+        ]},
+        { "semester": 5, "printedTotalEcts": 30, "page": 14, "courses": [
+          { "position": "3.2", "title": "Software Engineering", "type": "VI", "components": [{"type":"VI","ects":4}], "ects":4, "requirement": "mandatory" },
+          { "position": "4.3", "title": "Machine Learning", "type": "VI", "components": [{"type":"VI","ects":4}], "ects":4, "requirement": "mandatory" },
+          { "position": "5.5", "title": "Measurement-, Sensor- and Actuator Technology", "type": "VO + KS", "components": [{"type":"VO","ects":3},{"type":"KS","ects":3}], "ects":6, "requirement": "mandatory" },
+          { "position": "7.1", "title": "Lab", "type": "KS", "components": [{"type":"KS","ects":2}], "ects":2, "requirement": "elective", "prerequisite": "Choose lab courses from the offerings specified for bound elective 7; check each LV card." },
+          { "position": "8.x", "title": "Specialization", "type": "elective module", "components": [], "ects":8, "requirement": "elective", "prerequisite": "Choose from the curriculum's specialization options under bound elective 8." },
+          { "title": "Free Electives", "type": "elective module", "components": [], "ects":6, "requirement": "elective" }
+        ]},
+        { "semester": 6, "printedTotalEcts": 28, "page": 14, "courses": [
+          { "position": "6.1", "title": "Seminar", "type": "SE", "components": [{"type":"SE","ects":3}], "ects":3, "requirement": "mandatory" },
+          { "position": "6.2", "title": "Project", "type": "PR", "components": [{"type":"PR","ects":3}], "ects":3, "requirement": "mandatory" },
+          { "position": "6.3", "title": "Bachelor Thesis", "type": "Bachelor thesis", "components": [], "ects":4, "requirement": "mandatory" },
+          { "position": "7.1", "title": "Lab", "type": "KS", "components": [{"type":"KS","ects":2}], "ects":2, "requirement": "elective", "prerequisite": "Choose lab courses from the offerings specified for bound elective 7; check each LV card." },
+          { "position": "8.x", "title": "Specialization", "type": "elective module", "components": [], "ects":12, "requirement": "elective", "prerequisite": "Choose from the curriculum's specialization options under bound elective 8." },
+          { "title": "Free Electives", "type": "elective module", "components": [], "ects":4, "requirement": "elective" }
+        ]}
+      ]
+    },
+    "dmcc": {
+      "name": "Digital Media, Culture, and Communication",
+      "curriculumVersion": "25W.1",
+      "effectiveDate": "2025-10-01",
+      "source": "dmcc.pdf",
+      "planPages": [23, 24, 25],
+      "requirementPages": [12, 13, 14, 15, 16],
+      "applicabilityPages": [1, 17],
+      "recommendation": "Unverbindlicher empfohlener Studienverlauf",
+      "applicabilityNote": "Version 25W.1 applies to students who began from winter semester 2025/26. The appendix gives recommended semester placements; the bound elective rules still require choosing two of the three tracks.",
+      "semesters": [
+        { "semester": 1, "page": 24, "courses": [
+          { "module":"Pflichtfach 1: Introduction to DMC²", "title":"DMC²@AAU (StEOP)", "type":"KS", "ects":2, "requirement":"mandatory" },
+          { "module":"Pflichtfach 1: Introduction to DMC²", "title":"Scientific Work: Basics", "type":"KS", "ects":4, "requirement":"mandatory" },
+          { "module":"Pflichtfach 1: Introduction to DMC²", "title":"Introduction to DMC²: Key Theories and Approaches (StEOP)", "type":"VO", "ects":6, "requirement":"mandatory" },
+          { "module":"Pflichtfach 2: Methods & Data Analysis I", "title":"Introduction to qualitative methods", "type":"VI", "ects":4, "requirement":"mandatory" },
+          { "module":"Pflichtfach 2: Methods & Data Analysis I", "title":"Introduction to quantitative methods", "type":"VI", "ects":4, "requirement":"mandatory" },
+          { "module":"Pflichtfach 3: Media, AI & Digital Transformations", "title":"Current issues on Media, AI and Digital Transformations", "type":"VO/VI", "ects":4, "requirement":"mandatory" },
+          { "module":"Pflichtfach 4: Digital Media & Communication Practice", "title":"Digital Media & Communication Practice I", "type":"KS", "ects":4, "requirement":"mandatory" }
+        ]},
+        { "semester": 2, "page": 24, "courses": [
+          { "module":"Pflichtfach 1: Introduction to DMC²", "title":"Thematic Track Preview", "type":"VO", "ects":4, "requirement":"mandatory" },
+          { "module":"Pflichtfach 3: Media, AI & Digital Transformations", "title":"Ethical issues in Media, AI and Digital Transformations", "type":"VO/VI", "ects":4, "requirement":"mandatory" },
+          { "module":"Pflichtfach 3: Media, AI & Digital Transformations", "title":"Gender & Diversity Issues in Media, AI, & Digital Transformations", "type":"VO/VI", "ects":4, "requirement":"mandatory" },
+          { "module":"Pflichtfach 4: Digital Media & Communication Practice", "title":"Digital Media & Communication Practice II", "type":"KS", "ects":4, "requirement":"mandatory" },
+          { "module":"Pflichtfach 5: Theory & Research Practice in Digital Media", "title":"Theory of Science and Scientific Practice", "type":"VI", "ects":4, "requirement":"mandatory" },
+          { "module":"Pflichtfach 5: Theory & Research Practice in Digital Media", "title":"Research Practice in Digital Media I", "type":"PS", "ects":4, "requirement":"mandatory" },
+          { "module":"Pflichtfach 6: Methods & Data Analysis II", "title":"Digital methods I", "type":"VI", "ects":4, "requirement":"mandatory", "prerequisite":"The curriculum states that Pflichtfach 2 must be completed before Digital Methods I (p. 20)." }
+        ]},
+        { "semester": 3, "page": 25, "courses": [
+          { "module":"Pflichtfach 5: Theory & Research Practice in Digital Media", "title":"Research Practice in Digital Media II", "type":"PS", "ects":4, "requirement":"mandatory" },
+          { "module":"Pflichtfach 6: Methods & Data Analysis II", "title":"Digital methods II", "type":"VI", "ects":4, "requirement":"mandatory", "prerequisite":"The curriculum states that Pflichtfach 2 and Digital Methods I must be completed before Digital Methods II (p. 20)." },
+          { "track":"Sustainability & Digital Health (choose track as part of 2 of 3 bound electives)", "title":"Special Topics in Sustainability & Digital Health", "type":"VO/VI", "ects":4, "requirement":"elective" },
+          { "track":"Sustainability & Digital Health (choose track as part of 2 of 3 bound electives)", "title":"Research Project in Sustainability & Digital Health", "type":"SE", "ects":8, "requirement":"elective", "recommendedSemesterRange":[3,4] },
+          { "track":"Digital Life & Cultures (choose track as part of 2 of 3 bound electives)", "title":"Special Topics in Digital Life & Cultures", "type":"VO/VI", "ects":4, "requirement":"elective" },
+          { "track":"Digital Life & Cultures (choose track as part of 2 of 3 bound electives)", "title":"Research Project in Digital Life & Cultures", "type":"SE", "ects":8, "requirement":"elective", "recommendedSemesterRange":[3,4] },
+          { "track":"Digital Publics & Online Participation (choose track as part of 2 of 3 bound electives)", "title":"Special Topics in Digital Publics & Online Participation", "type":"VO/VI", "ects":4, "requirement":"elective" }
+        ]},
+        { "semester": 4, "page": 25, "courses": [
+          { "module":"Pflichtfach 7: Datafication", "title":"Data Ethics & Regulations", "type":"VO/VI", "ects":4, "requirement":"mandatory" },
+          { "module":"Pflichtfach 7: Datafication", "title":"Digital Marketing", "type":"VO/VI", "ects":4, "requirement":"mandatory" },
+          { "track":"Sustainability & Digital Health (choose track as part of 2 of 3 bound electives)", "title":"Case Studies in Sustainability & Digital Health", "type":"SE", "ects":6, "requirement":"elective" },
+          { "track":"Sustainability & Digital Health (choose track as part of 2 of 3 bound electives)", "title":"Research Project in Sustainability & Digital Health", "type":"SE", "ects":8, "requirement":"elective", "recommendedSemesterRange":[3,4] },
+          { "track":"Digital Life & Cultures (choose track as part of 2 of 3 bound electives)", "title":"Case Studies in Digital Life & Cultures", "type":"SE", "ects":6, "requirement":"elective" },
+          { "track":"Digital Life & Cultures (choose track as part of 2 of 3 bound electives)", "title":"Research Project in Digital Life & Cultures", "type":"SE", "ects":8, "requirement":"elective", "recommendedSemesterRange":[3,4] }
+        ]},
+        { "semester": 5, "page": 25, "courses": [
+          { "module":"Pflichtfach 7: Datafication", "title":"Social Media, Digital Traces & Platformization", "type":"VO/VI", "ects":4, "requirement":"mandatory" },
+          { "track":"Digital Publics & Online Participation (choose track as part of 2 of 3 bound electives)", "title":"Case Studies in Digital Publics & Online Participation", "type":"SE", "ects":6, "requirement":"elective" },
+          { "track":"Digital Publics & Online Participation (choose track as part of 2 of 3 bound electives)", "title":"Research Project in Publics & Online Participation", "type":"SE", "ects":8, "requirement":"elective", "recommendedSemesterRange":[5,6] }
+        ]},
+        { "semester": 6, "page": 25, "courses": [
+          { "module":"Pflichtfach 5: Theory & Research Practice in Digital Media", "title":"Thesis Writing Lab", "type":"KS", "ects":2, "requirement":"mandatory" },
+          { "module":"Bachelorarbeit", "title":"Bachelorarbeit", "type":"Bachelor thesis", "ects":6, "requirement":"mandatory" },
+          { "track":"Digital Publics & Online Participation (choose track as part of 2 of 3 bound electives)", "title":"Research Project in Publics & Online Participation", "type":"SE", "ects":8, "requirement":"elective", "recommendedSemesterRange":[5,6] }
+        ]}
+      ],
+      "sourceNotes": ["Bound elective students choose two of the three named tracks; elective-track rows are not all requirements for one student.", "The appendix gives a recommended sequence. Verify prerequisites and the current LV card before registration."]
+    },
+    "ibec": {
+      "name": "International Business and Economics",
+      "curriculumVersion": "24W.2",
+      "effectiveDate": "2024-10-01",
+      "amendmentEffectiveDate": "2026-10-01",
+      "source": "ibec.pdf",
+      "planPages": [17],
+      "requirementPages": [11, 12, 13, 14, 15],
+      "applicabilityPages": [1, 16],
+      "recommendation": "Unverbindlicher empfohlener Studienverlauf",
+      "applicabilityNote": "Version 24W.2 applies to students who began from winter semester 2024/25; its non-structural 2026 amendment applies from 2026-10-01. Students still under version 19W may use its transition period until 2028-03-31; that older PDF is not among the supplied files, so do not assume this 24W.2 plan applies to them.",
+      "semesterAllocation": "range-only",
+      "sourceNotes": ["Appendix page 17 assigns subject blocks to ranges of semesters rather than listing a complete LV-by-LV plan for each semester. ECTS totals shown for a block cover the whole block, not the named semester.", "The appendix contains separate ranges for the International Business and Economics study branch and the University of Ljubljana joint-programme branch. This data records the standard study branch; the joint branch must be resolved separately from the student's profile.", "The appendix recommends completing required subjects before bound electives and says expected prerequisites are on individual LV cards."] ,
+      "branches": {
+        "standard": [
+          {"name":"Studieneingangs- und Orientierungsphase (StEOP)","semesterRange":[1,1],"ects":8,"requirement":"mandatory"},
+          {"name":"Principles of Business","semesterRange":[1,4],"ects":32,"requirement":"mandatory","courses":[{"title":"Introduction to Business","type":"VO/VI","ects":2},{"title":"BUS 1: Financial Reporting","type":"VO/VI","ects":4},{"title":"BUS 2: People and Organizations","type":"VO/VI","ects":4},{"title":"BUS 3: Entrepreneurship and Innovation","type":"VO/VI","ects":4},{"title":"BUS 4: Capital Budgeting and Financing","type":"VI/VO + KS","components":[{"type":"VI/VO","ects":2},{"type":"KS","ects":2}],"ects":4},{"title":"BUS 5: Public Management","type":"VO/VI","ects":4},{"title":"BUS 6: Marketing","type":"VO/VI","ects":4},{"title":"BUS 7: Operations Management, Logistics and Purchasing","type":"VO/VI","ects":4},{"title":"BUS 8: Management Accounting","type":"VO/VI","ects":4}]},
+          {"name":"Principles of Economics","semesterRange":[1,3],"ects":16,"requirement":"mandatory","courses":[{"title":"Introduction to Economics I","type":"VO/VI","ects":2},{"title":"ECON 1: Introduction to Economics II","type":"VO/VI","ects":4},{"title":"ECON 2: Microeconomics I","type":"VI","ects":6},{"title":"ECON 3: Macroeconomics I","type":"VI","ects":6}]},
+          {"name":"Methodology in Business and Economics Research","semesterRange":[1,3],"ects":26,"requirement":"mandatory","courses":[{"title":"Methodology 1: Mathematics I","type":"VI/VO + KS","components":[{"type":"VI/VO","ects":4},{"type":"KS","ects":2}],"ects":6},{"title":"Methodology 1: Mathematics II","type":"VI/VO + KS","components":[{"type":"VI/VO","ects":4},{"type":"KS","ects":2}],"ects":6},{"title":"Methodology 2: Statistics I","type":"VI/VO + KS","components":[{"type":"VI/VO","ects":4},{"type":"KS","ects":2}],"ects":6},{"title":"Methodology 3","type":"VO/VI/KS","ects":8}]},
+          {"name":"Introduction to Sociology","semesterRange":[2,4],"ects":4,"requirement":"mandatory","courses":[{"title":"Introduction to Sociology","type":"VO/VI","ects":4}]},
+          {"name":"Introduction to Gender Studies","semesterRange":[2,4],"ects":4,"requirement":"mandatory","courses":[{"title":"Introduction to Gender Studies","type":"VO/VI","ects":4}]},
+          {"name":"Topics in International Business","semesterRange":[3,6],"ects":16,"requirement":"mandatory","courses":[{"title":"Introduction to International Business","type":"VO/VI","ects":4},{"title":"Topics in International Business 1","type":"VI","ects":4},{"title":"Topics in International Business 2","type":"VO/VI","ects":4},{"title":"Topics in International Business 3","type":"VO/VI","ects":4}]},
+          {"name":"Topics in International Economics","semesterRange":[3,6],"ects":16,"requirement":"mandatory","courses":[{"title":"International Economics","type":"VO/VI","ects":4},{"title":"Microeconomics II","type":"VO/VI","ects":4},{"title":"Macroeconomics II","type":"VO/VI","ects":4},{"title":"Empirical Methods I","type":"VO/VI","ects":4}]},
+          {"name":"Gebundenes Wahlfachbündel I","semesterRange":[3,6],"ects":24,"requirement":"elective"},
+          {"name":"Gebundenes Wahlfachbündel II","semesterRange":[4,6],"ects":16,"requirement":"elective"},
+          {"name":"Freie Wahlfächer","semesterRange":[4,6],"ects":10,"requirement":"elective"},
+          {"name":"Bachelorarbeit und -seminar","semesterRange":[5,6],"ects":8,"requirement":"mandatory","courses":[{"title":"Bachelor’s thesis","type":"Bachelor thesis","ects":6},{"title":"Bachelor’s thesis seminar","type":"Seminar","ects":2}]}
+        ],
+        "ljubljanaJoint": [
+          {"name":"Studieneingangs- und Orientierungsphase (StEOP)","semesterRange":[1,1],"ects":8,"requirement":"mandatory"},
+          {"name":"Principles of Business","semesterRange":[1,4],"ects":32,"requirement":"mandatory"},
+          {"name":"Principles of Economics","semesterRange":[1,3],"ects":16,"requirement":"mandatory"},
+          {"name":"Methodology in Business and Economics Research","semesterRange":[1,3],"ects":26,"requirement":"mandatory"},
+          {"name":"Introduction to Sociology","semesterRange":[5,6],"ects":4,"requirement":"mandatory"},
+          {"name":"Introduction to Gender Studies","semesterRange":[1,2],"ects":4,"requirement":"mandatory"},
+          {"name":"Topics in International Business","semesterRange":[3,6],"ects":16,"requirement":"mandatory"},
+          {"name":"Topics in International Economics","semesterRange":[3,6],"ects":16,"requirement":"mandatory"},
+          {"name":"Gebundenes Wahlfachbündel I","semesterRange":[3,6],"ects":24,"requirement":"elective"},
+          {"name":"Gebundenes Wahlfachbündel II","semesterRange":[3,4],"ects":16,"requirement":"elective"},
+          {"name":"Freie Wahlfächer","semesterRange":[3,6],"ects":10,"requirement":"elective"},
+          {"name":"Bachelorarbeit und -seminar","semesterRange":[5,6],"ects":8,"requirement":"mandatory"}
+        ]
+      }
+    }
+  }
+}

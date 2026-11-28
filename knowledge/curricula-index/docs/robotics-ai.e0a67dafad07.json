@@ -1,0 +1,1164 @@
+{
+  "schemaVersion": 1,
+  "id": "92fd3a31c3de533023a0",
+  "source": {
+    "filename": "robotics-ai.pdf",
+    "relativePath": "robotics-ai.pdf",
+    "sha256": "e0a67dafad073501346626423e83760c4acf5ec69d20389a9bb73ef4fa4b5a81",
+    "pages": 14
+  },
+  "programmeKey": "rai",
+  "programmeName": "Robotics and Artificial Intelligence",
+  "programmeCode": "UL 033 295",
+  "curriculumVersion": "22W.2",
+  "effectiveDate": "2022-10-01",
+  "validFromYear": 2022,
+  "degreeEcts": 180,
+  "hasMajorMinorStructure": false,
+  "transitionalProvisionPages": [],
+  "pages": [
+    {
+      "page": 1,
+      "section": "other",
+      "text": "BEILAGE 1 zum Mitteilungsblatt\nSDNr. 19. Stück, Nr. 115.1 – 2025/2026, 19.06.2026\nCurriculum\nfür das Bachelorstudium\nRobotics and Artificial Intelligence\nKennzahl UL 033 295\n(Version 22W.2)\nDatum des In-Kraft-Tretens\n1. Oktober 2022\n1. Änderung: Mitteilungsblatt vom 19.06.2026, 19. Stück, Nr. 115.1, gültig ab 1.10.2026",
+      "tableRows": []
+    },
+    {
+      "page": 2,
+      "section": "appendix",
+      "text": "Curriculum für das Bachelorstudium\nRobotics and Artificial Intelligence\nInhaltsverzeichnis\n§ 1 Allgemeines ...................................................................................... 3\n§ 2 Qualifikationsprofil und Kompetenzen ..................................................... 3\n§ 3 Zulassungsvoraussetzungen ................................................................... 4\n§ 4 Akademischer Grad ............................................................................. 4\n§ 5 Aufbau und Gliederung des Studiums/Intendierte Lernergebnisse ................... 4\n§ 6 Studieneingangs- und Orientierungsphase ................................................. 7\n§ 7 Studienbezogener Auslandsaufenthalt/Mobilität ......................................... 7\n§ 8 Lehrveranstaltungen der Pflichtfächer ..................................................... 8\n§ 9 Lehrveranstaltungen der gebundenen Wahlfächer ...................................... 9\n§ 10 Freie Wahlfächer .............................................................................. 10\n§ 11 Lehrveranstaltungen mit beschränkter Zahl von Teilnehmerinnen und Teilnehmern\n.................................................................................................... 10\n§ 12 Lehrveranstaltungen mit besonderen Anmeldungsvoraussetzungen ................. 11\n§ 13 Bachelorarbeit.................................................................................. 11\n§ 14 Verwendung von anderen Sprachen als Englisch ......................................... 11\n§ 15 Prüfungsordnung ............................................................................... 12\n§ 16 In-Kraft-Treten ................................................................................. 12\nANHANG Unverbindlicher empfohlener Studienverlauf ....................................... 13\n2",
+      "tableRows": []
+    },
+    {
+      "page": 3,
+      "section": "other",
+      "text": "§ 1 Allgemeines\n(1) Der Umfang des Bachelorstudiums Robotics and Artificial Intelligence beträgt 180 Eu-\nropean Credit Transfer System-Anrechnungspunkte (ECTS-AP). Dies entspricht einer\nvorgesehenen Studiendauer von sechs Semestern. Das Bachelorstudium Robotics and\nArtificial Intelligence ist gemäß § 54 Abs. 1 Universitätsgesetz 2002 (UG) der Gruppe\nder ingenieurwissenschaftlichen Studien zugeordnet.\n(2) Das Arbeitspensum für die einzelne Studienleistung wird in ECTS-AP angegeben, wobei\ndas Arbeitspensum eines Jahres 1500 Echtstunden zu betragen hat und diesem Arbeits-\npensum 60 ECTS-AP zugeteilt werden (§ 54 Abs. 2 UG). Das Arbeitspensum umfasst den\nSelbststudienanteil und die Semesterstunden (SSt)/Kontaktstunden inkl. der Teil-\nnahme am Beurteilungsverfahren.\n(3) Das Bachelorstudium wird in englischer Sprache abgehalten.\n§ 2 Qualifikationsprofil und Kompetenzen\n(1) Das Qualifikationsprofil beschreibt die wissenschaftlichen und beruflichen Qualifika-\ntionen, die Studierende durch die Absolvierung des Studiums erwerben.\n(2) Ausgangssituation : Das Bachelorstudium Robotics and Artificial Intelligence (AI) ver-\nmittelt Kenntnisse und Fähigkeiten im Bereich der Robotik und künstlichen Intelligenz.\nZiel ist es, die Absolventinnen und Absolventen zur selbständigen Bearbeitung umfang-\nreicher Aufgabenstellungen in diesem Bereich zu befähigen und sie auf ein weiterfüh-\nrendes Studium oder auf eine erfolgreiche Karriere in relevanten Industriezweigen vor-\nzubereiten. Die Anwendungsgebiete von Robotik und AI sind vielfältig und entwickeln\nsich teils rasant. Von kollaborativen Leichtbaurobotern in der verarbeitenden Indust-\nrie, über interventionelle oder diagnostische Roboter in der Medizin, bis hin zum Ein-\nsatz unbemannter Fluggeräte in der Landwirtschaft oder der Weltraumfahrt, die Kom-\nbination aus klassischer Robotik mit modernen AI-Methoden ermöglicht nicht nur effi-\nzientere Abläufe, sondern schafft gänzlich neue Anwendungsfelder in allen Wirt-\nschaftssektoren. Damit die Absolventinnen und Absolventen dieses dynamische Umfeld\naktiv mitgestalten können, werden neben den erforderlichen Grundlagen der Physik,\nElektrotechnik, Informatik, Mathematik und Robotik auch die Grundlagen der Künstli-\nchen Intelligenz sowie die Anwendungen der Künstlichen Intelligenz in der Robotik ver-\nmittelt.\n(3) Lernergebnisse : Generell sind Absolventinnen und Absolventen dieses Bachelorstudi-\nums in der Lage, grundlegende Prinzipien von Robotik und künstlicher Intelligenz zu\nverstehen und zu erklären. Sie können Problemstellungen in diesen Bereichen identi-\nfizieren und geeignete Lösungsansätze auswählen. Dabei kombinieren sie Grundlagen-\nwissen aus den Bereichen Mathematik, Physik, Elektrotechnik und Informatik mit Me-\nthoden der Robotik und der künstlichen Intelligenz. Absolventinnen und Absolventen\nsind darüber hinaus in der Lage, ethische und soziale Aspekte in der Anwendung von\nRobotik und künstlicher Intelligenz zu erklären und dieses Wissen auch auf praktische\nFälle anzuwenden. In den Spezialisierungen können sie sich weiterführende Kompeten-\nzen in den relevanten Feldern “Robotics & AI Applications”, “Design and Modelling\nTools for Robotics“, sowie “Autonomous Systems and Networks“ aneignen. Gender -\n3",
+      "tableRows": []
+    },
+    {
+      "page": 4,
+      "section": "prerequisites",
+      "text": "Wissen und Gender-Kompetenzen können durch Lehrveranstaltungen aus dem Gebun-\ndenem Wahlfach Feminist Science/Gender Studies erworben werden (§ 10).\n(4) Qualifikation : Durch einen breiten Kanon an Fächern erwerben Studierende grundle-\ngende Kenntnisse und praktische Fertigkeiten. Die Basis bilden notwendige fächerüber-\ngreifende Grundlagen aus der Physik (Elektrizität, Magnetismus, Mechanik, Thermody-\nnamik und Kinematik), der Mathematik (Lineare Algebra, Analysis, Stochastik und Sta-\ntistik), der Elektrotechnik (digitale Schaltungen und Schaltungstechnik), der Informatik\n(Betriebssysteme, objektorientierte Programmierung, Software Engineering, Netz-\nwerke), der Regelungstechnik (Systemtheorie und Regelungstechnik) und der künstli-\nchen Intelligenz (Logik, symbolische KI, maschinelles Lernen). Diese werden durch\nfachspezifische Kenntnisse im Bereich der Robotik und den Anwendungen von künstli-\ncher Intelligenz in der Robotik ergänzt.\n(5) Berufs- und Tätigkeitsfelder : Die Absolventinnen und Absolventen des Bachelorstudi-\nums Robotics and Artificial Intelligence sind Fachkräfte, die in kleinen, mittleren und\ngroßen Unternehmen und Institutionen zum Einsatz kommen. Sie können Projekte\nselbstständig wie auch in Abstimmung mit Auftraggebenden im Team spezifizieren,\nplanen, durchführen, leiten und evaluieren. Die Absolventinnen und Absolventen wer-\nden unter anderem in den Anwendungsbereichen Automatisierung, Mobilität, Energie,\nDigitalisierung, Gesundheit, Agrar-Wirtschaft und in gesellschafts-politischen Berei-\nchen benötigt.\n§ 3 Zulassungsvoraussetzungen\n(1) Es gelten die Bestimmungen des UG betreffend die Zulassung zum Bachelorstudium.\n(2) Bei Personen, deren Erstsprache nicht Englisch ist, werden Kenntnisse der englischen\nSprache auf dem Niveau B2 des Gemeinsamen Europäischen Referenzrahmens für Spra-\nchen (GERS) vorausgesetzt.\n§ 4 Akademischer Grad\nAbsolventinnen und Absolventen dieses Bachelorstudiums wird der akademische Grad „Ba-\nchelor“ mit dem Zusatz „of Science“ (abgekürzt: BSc) verliehen. Im Falle der Führung ist\ndieser akademische Grad dem Namen nachzustellen.\n§ 5 Aufbau und Gliederung des Studiums/Intendierte Lernergebnisse\nTabelle 1: Aufbau des Bachelorstudiums\nFach/ Fachbezeichnung Intendierte Lernergebnisse ECTS-AP\nStudienleistung\nRequired 1 Robotics Die Studierenden sind nach erfolgreicher 15,5\nSubjects Engineering Absolvierung des Faches in der Lage,\nFundamentals - die Studienwahl unter Berücksichti-\ngung für die berufliche Zukunft zu re-\nflektieren\n4",
+      "tableRows": [
+        [
+          "Fach/",
+          "Fachbezeichnung Intendierte Lernergebnisse",
+          "ECTS-AP"
+        ],
+        [
+          "Required",
+          "1 Robotics",
+          "Die Studierenden sind nach erfolgreicher 15,5"
+        ],
+        [
+          "Subjects",
+          "Engineering",
+          "Absolvierung des Faches in der Lage,"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "section": "other",
+      "text": "- Grundlagen der Robotik und Ihrer An-\nwendung sowie Maßnahmen für einen\nsicheren Betrieb (Safety) zu verstehen\nund zu erklären.\ndie wichtigsten Begriffe und Gesetz-\nmäßigkeiten der Elektrizität und des\nMagnetismus zu erklären und anhand\nkonkreter Beispiele anzuwenden.\n- die wichtigsten Begriffe und Gesetz-\nmäßigkeiten der Kinematik, Dynamik\nund Thermodynamik zu erklären und\nanhand konkreter Beispiele anzuwen-\nden.\n2 Mathematics Die Studierenden sind nach erfolgreicher 28\nAbsolvierung des Faches in der Lage,\ngrundlegende Begriffe und Methoden der\nAnalysis, der linearen Algebra, der diskre-\nten Mathematik, der Stochastik sowie die\nwichtigsten statistischen Grundkenntnisse\nzu erklären und anzuwenden.\n3 Computer Die Studierenden sind nach erfolgreicher 22\nScience and Absolvierung des Faches in der Lage,\nSoftware- - einfache strukturierte und objektba-\ndevelopment sierte Programme mit Hilfe von Ent-\nwicklungswerkzeugen zu entwerfen\nund implementieren.\n- Programme und Softwaresysteme ge-\nmäß einem Entwicklungsprozess zu\nplanen, zu entwerfen, zu implemen-\ntieren, zu testen und zu vermessen.\n- die Komponenten, Organisation und\nArbeitsweise moderner Rechner und\nNetzwerke zu erläutern und in Beispie-\nlen zu implementieren.\n- wichtige Datenstrukturen und Algorith-\nmen zu kennen und diese nach ihrer\nalgorithmischen Komplexität zu beur-\nteilen.\n- grundlegende Herausforderungen der\nSystemsicherheit und mitigierende\nMaßnahmen zu erläutern.\n4 Artificial Die Studierenden sind nach erfolgreicher 22,5\nIntelligence Absolvierung des Faches in der Lage,\n- die wesentlichen Konzepte und Metho-\nden der Artificial Intelligence zu erklä-\nren.\n- Artificial Intelligence Systeme zu ent-\nwerfen,zu konkreten Problemstellun-\ngen der Artificial Intelligence passende\n5",
+      "tableRows": [
+        [
+          "2 Mathematics Die Studierenden sind nach erfolgreicher",
+          "28"
+        ],
+        [
+          "3 Computer",
+          "Die Studierenden sind nach erfolgreicher",
+          "22"
+        ],
+        [
+          "Science and",
+          "Absolvierung des Faches in der Lage,"
+        ],
+        [
+          "Software-",
+          "- einfache strukturierte und objektba-"
+        ],
+        [
+          "development",
+          "sierte Programme mit Hilfe von Ent-"
+        ],
+        [
+          "4 Artificial",
+          "Die Studierenden sind nach erfolgreicher 22,5"
+        ],
+        [
+          "Intelligence",
+          "Absolvierung des Faches in der Lage,"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "section": "other",
+      "text": "Methoden zu identifizieren und anzu-\nwenden, sowie die Grenzen von Artifi-\ncial Intelligence Systemen zu analysie-\nren.\n- die theoretischen Grundlagen des ma-\nschinellen Lernens zu erläutern und\nauf praktische Beispiele anzuwenden.\n- soziale und ethische Aspekte von Arti-\nficial Intelligence Systemen zu erken-\nnen und zu analysieren.\n5 Information and Die Studierenden sind nach erfolgreicher 36\nCommunications Absolvierung des Faches in der Lage,\nEngineering - Methoden der Schaltungsanalyse anzu-\nwenden.\n- Funktionsprinzipien von analogen und\nvon digitalen Komponenten zu erklä-\nren und im analogen und digitalen\nSchaltungsentwurf anzuwenden.\n- Hardwarebeschreibungssprachen und\nanaloge Schaltungssimulatoren anzu-\nwenden.\n- Methoden für Signaltransformationen\nund grundlegende Methoden für die\nAnalyse von linearen und zeitinvarian-\nten Systemen anzuwenden.\n- Konzepte und Techniken für die Über-\ntragung von Signalen und Daten über\neinen Kommunikationskanal zu erklä-\nren.\n- Methoden zur Messung von elektri-\nschen und nichtelektrischen Größen\nanzuwenden.\n- Sensoren und Aktuatoren für jeweilige\nAnwendungszwecke auszuwählen.\n- Methoden der Systemtheorie zur Be-\nschreibung von linearen, zeitinvarian-\nten Systemen zu erläutern und anzu-\nwenden.\n- Konzepte der Regelungstechnik zur\nAnalyse von Standard-Regelkreisen und\nzur Dimensionierung von Standard-\nReglern anzuwenden.\n6 Bachelor´s Die Studierenden sind nach erfolgreicher 10\nThesis and Absolvierung des Faches in der Lage,\nSeminar - eine Aufgabe nach den Regeln fundier-\nten ingenieur- wissenschaftlichen Ar-\nbeitens zu definieren, zu planen,\ndurchzuführen, zu dokumentieren und\nzu präsentieren.\n6",
+      "tableRows": [
+        [
+          "5 Information and Die Studierenden sind nach erfolgreicher",
+          "36"
+        ],
+        [
+          "Engineering",
+          "- Methoden der Schaltungsanalyse anzu-"
+        ],
+        [
+          "6 Bachelor´s",
+          "Die Studierenden sind nach erfolgreicher",
+          "10"
+        ],
+        [
+          "Thesis and",
+          "Absolvierung des Faches in der Lage,"
+        ],
+        [
+          "Seminar",
+          "- eine Aufgabe nach den Regeln fundier-"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "section": "other",
+      "text": "Elective 7 Labs Die Studierenden sind nach erfolgreicher 12\nSubjects Robotics & AI Absolvierung des Faches in der Lage,\n- Methoden entsprechend der eigenen\nInteressen auf praktische Problemstel-\nlungen anzuwenden.\n8 Specialization Die Studierenden sind nach erfolgreicher 24\nAbsolvierung des Faches in der Lage,\n- entsprechend der eigenen Interessen\ngezielt tiefergehende Kenntnisse und\nMethoden aus dem Spezialisierungs-\nfach zu erläutern und entsprechend\nder Aufgabenstellung selbstständig\nauszuwählen und anzuwenden.\nOpen Electives 9 Die Studierenden erwerben weitere Quali- 10\nfikationen nach individueller Wahl.\nSumme: 180\n§ 6 Studieneingangs- und Orientierungsphase\n(1) Gemäß § 66 UG vermittelt die Studieneingangs- und Orientierungsphase (StEOP der\noder dem Studierenden einen Überblick über die wesentlichen Inhalte des Studiums\nund dessen weiteren Verlauf und schafft eine sachliche Entscheidungsgrundlage für die\npersönliche Beurteilung ihrer oder seiner Studienwahl.\n(2) Die StEOP findet im ersten Semester des Studiums statt und umfasst folgende Lehrver-\nanstaltungen im Ausmaß von 12,5 ECTS-AP. Sie besteht aus den Lehrveranstaltungen\nzu den in den Pflichtfächern angeführten Positionen 1.1 Introduction to the Robotics\nand Artificial Intelligence Program , 1.2 Physics for Engineers: Kinematics, Dynamics\nand Thermodynamics sowie 3.1 Introduction to Structured and Object-based Program-\nming .\n(3) Vor der vollständigen Absolvierung der StEOP dürfen gemäß Satzung B § 14 Abs. 7 wei-\nterführende Lehrveranstaltungen im Ausmaß von 22 ECTS-AP absolviert werden. Ge-\nmäß § 66 Abs. 3 UG sind anerkannte Prüfungen gemäß § 78 UG, andere Studienleistun-\ngen, Tätigkeiten und Qualifikationen darin nicht mit einzurechnen.\n§ 7 Studienbezogener Auslandsaufenthalt/Mobilität\n(1) Es wird allen Studierenden des Bachelorstudiums nachdrücklich empfohlen, im Rahmen\nihres Studiums einen studienbezogenen Auslandsaufenthalt zu absolvieren. Zu diesem\nZweck können transnationale EU-, staatliche oder universitäre Mobilitätsprogramme in\nAnspruch genommen werden. Im Rahmen eines studienbezogenen Auslandaufenthaltes\nabsolvierte Prüfungen und Praktika/andere Studienleistungen werden nach Maßgabe\nder Bestimmungen gemäß § 78 UG für im Curriculum vorgeschriebenen Prüfungen und\nandere Studienleistungen anerkannt werden. Als Mobilitätsfenster wird das dritte oder\nvierte Semester empfohlen. Es wird weiters empfohlen, während eines einsemestrigen\nAuslandsaufenthalts Studienleistungen im Umfang von 30 ECTS-AP zu erbringen.\n7",
+      "tableRows": [
+        [
+          "Elective",
+          "7 Labs",
+          "Die Studierenden sind nach erfolgreicher",
+          "12"
+        ],
+        [
+          "Subjects",
+          "Robotics & AI Absolvierung des Faches in der Lage,"
+        ],
+        [
+          "8 Specialization Die Studierenden sind nach erfolgreicher",
+          "24"
+        ],
+        [
+          "Open Electives 9",
+          "Die Studierenden erwerben weitere Quali- 10"
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "section": "other",
+      "text": "(2) Auf Antrag ordentlicher Studierender, die Teile ihres Studiums im Ausland durchführen\nwollen, ist im Voraus mit Bescheid festzustellen, welche der geplanten Prüfungen und\nanderen Studienleistungen anerkannt werden können (§ 78 Abs. 5 UG). In jedem Fall\nsind Studierende aufgefordert, in Bezug auf die mögliche und beabsichtigte Anerken-\nnung vorab die zuständige Studienprogrammleiterin bzw. den zuständigen Studienpro-\ngrammleiter zu kontaktieren.\n§ 8 Lehrveranstaltungen der Pflichtfächer\nPflichtfächer sind die das Studium kennzeichnenden Fächer, über die Prüfungen abzulegen\nsind. Die Lehrveranstaltungen der Pflichtfächer umfassen 134 ECTS-AP und sind der folgen-\nden Tabelle zu entnehmen:\nTabelle 2: Pflichtfächer und zugeordnete Lehrveranstaltungen\nLV-Bezeichnung LV-Art SSt ECTS-AP\n1 Robotics 1.1 Introduction to the Robotics and Artificial Intelli- VI 1 0,5\nEngineering gence Program (LV der StEOP)\nFundamentals\n1.2 Physics for Engineers: Kinematics, Dynamics and VI 4 6\nThermodynamics (LV der StEOP)\n1.3 Physics for Engineers: Electricity and Magnetism VO + KS 3 + 2 4 + 2\n1.4 Introduction to Robotics VO 2 3\nSumme: 12 15,5\n2 Mathematics 2.1 Analysis 1 for Engineers VO + UE 5 + 2 7,5 + 3\n2.3 Analysis 2 for Engineers VO + UE 4 + 2 5 + 3\n2.4 Linear Algebra for Engineers VO + UE 2,5 + 1 3 + 2\n2.5 Stochastics for Engineers VI 3 4,5\nSumme: 19,5 28\n3 Computer 3.1 Introduction to Structured and Object-based VO + UE 2 + 2 2 + 4\nScience and Programming (LV der StEOP)\nSoftware-\n3.2 Software Engineering VI 2 4\ndevelopment\n3.3 Algorithms and Data Structures VO + UE 2 + 2 2 + 4\n3.4 Operating Systems and Computer Networks VO + UE 2 + 2 2 + 4\nSumme: 14 22\n4 Artificial 4.1 Introduction to Artificial Intelligence I VI 2 3\nIntelligence\n4.2 Introduction to Artificial Intelligence II VI 2 3\n4.3 Machine Learning VI 2 4\n4.4 Responsible Robotics & AI: Ethics, Governance and VI 2 4\nSociety\n4.5 Symbolic Artificial Intelligence and Logic VI 2 4\n4.6 Statistical Learning VI 3 4,5\nSumme: 13 22,5\n5 Information 5.1 Design of Digital Circuits VO + KS 2 + 2 3 + 3\nand\n5.2 Circuit Engineering VO + KS 2 + 2 3 + 3\n8",
+      "tableRows": [
+        [
+          "LV-Bezeichnung",
+          "LV-Art SSt ECTS-AP"
+        ],
+        [
+          "1 Robotics",
+          "1.1 Introduction to the Robotics and Artificial Intelli- VI",
+          "1",
+          "0,5"
+        ],
+        [
+          "Engineering",
+          "gence Program (LV der StEOP)"
+        ],
+        [
+          "1.2 Physics for Engineers: Kinematics, Dynamics and",
+          "VI",
+          "4",
+          "6"
+        ],
+        [
+          "1.3 Physics for Engineers: Electricity and Magnetism",
+          "VO + KS 3 + 2 4 + 2"
+        ],
+        [
+          "1.4 Introduction to Robotics",
+          "VO",
+          "2",
+          "3"
+        ],
+        [
+          "2 Mathematics 2.1 Analysis 1 for Engineers",
+          "VO + UE 5 + 2 7,5 + 3"
+        ],
+        [
+          "2.3 Analysis 2 for Engineers",
+          "VO + UE 4 + 2 5 + 3"
+        ],
+        [
+          "2.4 Linear Algebra for Engineers",
+          "VO + UE 2,5 + 1 3 + 2"
+        ],
+        [
+          "2.5 Stochastics for Engineers",
+          "VI",
+          "3",
+          "4,5"
+        ],
+        [
+          "3 Computer",
+          "3.1 Introduction to Structured and Object-based",
+          "VO + UE 2 + 2 2 + 4"
+        ],
+        [
+          "Science and",
+          "Programming (LV der StEOP)"
+        ],
+        [
+          "3.2 Software Engineering",
+          "VI",
+          "2",
+          "4"
+        ],
+        [
+          "3.3 Algorithms and Data Structures",
+          "VO + UE 2 + 2 2 + 4"
+        ],
+        [
+          "3.4 Operating Systems and Computer Networks",
+          "VO + UE 2 + 2 2 + 4"
+        ],
+        [
+          "Summe: 14",
+          "22"
+        ],
+        [
+          "4 Artificial",
+          "4.1 Introduction to Artificial Intelligence I",
+          "VI",
+          "2",
+          "3"
+        ],
+        [
+          "4.2 Introduction to Artificial Intelligence II",
+          "VI",
+          "2",
+          "3"
+        ],
+        [
+          "4.3 Machine Learning",
+          "VI",
+          "2",
+          "4"
+        ],
+        [
+          "4.4 Responsible Robotics & AI: Ethics, Governance and",
+          "VI",
+          "2",
+          "4"
+        ],
+        [
+          "4.5 Symbolic Artificial Intelligence and Logic",
+          "VI",
+          "2",
+          "4"
+        ],
+        [
+          "4.6 Statistical Learning",
+          "VI",
+          "3",
+          "4,5"
+        ],
+        [
+          "5 Information 5.1 Design of Digital Circuits",
+          "VO + KS 2 + 2 3 + 3"
+        ],
+        [
+          "5.2 Circuit Engineering",
+          "VO + KS 2 + 2 3 + 3"
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "section": "other",
+      "text": "Communications 5.3 System Theory VO + KS 2 + 2 3 + 3\nEngineering\n5.4 Communication Systems Engineering VO + KS 2 + 2 3 + 3\n5.5 Measurement-, Sensor- and Actuator Technology VO + KS 2 + 2 3 + 3\n5.6 Control Engineering VO + KS 2 + 2 3 + 3\nSumme: 24 36\n6 Bachelor´s 6.1 Seminar SE 2 3\nThesis and\n6.2 Project PR 2 3\nSeminar\n6.3 Bachelor Thesis 4\nSumme: 4 10\n§ 9 Lehrveranstaltungen der gebundenen Wahlfächer\n(1) Gebundene Wahlfächer sind jene Fächer, die die Studierenden nach den Bestimmungen\ndes Curriculums wählen können. Es sind insgesamt 36 ECTS-AP an gebundenen Wahlfä-\nchern zu absolvieren. Dabei sind Lehrveranstaltungen im Ausmaß von 12 ECTS-AP aus\ndem gebundenen Wahlfach 7 und Lehrveranstaltungen im Ausmaß von 24 ECTS-AP aus\ndem gebundenen Wahlfach 8 zu wählen.\n(2) In den Spezialisierungen im gebundenen Wahlfach 8 werden folgende Inhalte vermit-\ntelt:\nDie Spezialisierung Robotics & AI Applications (siehe 8.1) hat die Anwendungsmög-\nlichkeiten moderner AI-Methoden in der Robotik zum Schwerpunkt, wobei sowohl the-\noretische Grundlagen wie auch Konzepte zur praktischen Implementierung vermittelt\nwerden. Adressierte Themenfelder sind unter anderem: maschinelles Sehen (Robotic\nVision), Zustandsschätzung, Simultaneous Localization and Mapping (SLAM) sowie AI-\nbasierte Regelung und Pfadplanung.\nIn der Spezialisierung Design & Modeling Tools for Robotics (siehe 8.2) werden zu-\nsätzliche Kenntnisse im Bereich der Mikroelektronik sowie die Grundlagen und prakti-\nschen Anwendungsmöglichkeiten von Simulationsmethoden in der Robotik vermittelt.\nSchwerpunkte sind neben numerischen Methoden zur Simulation von Systemen und re-\nlevanter Software-Tools auch AI-basierte Simulationsmethoden wie z.B. die System-\nmodellierung mit neuronalen Netzwerken.\nDie Spezialisierung Autonomous Systems and Networks (siehe 8.3) beschäftigt sich\nmit Konzepten der (drahtlosen) Kommunikation in dezentralen (Sensor-) Netzwerken.\nNeben grundlegenden Kommunikationsprotokollen, aktuellen Standards wie LTE und\nIEEE 802.11 sowie Aspekten der Systemsicherheit in Netzwerken, werden auch überge-\nordnete Phänomene wie Synchronisation und Schwarmverhalten behandelt.\nDie Spezialisierung Feminist Science/Gender Studies (siehe 8.4) bietet Studierenden\ndie Möglichkeit ihr technisches Wissen mit Kompetenzen aus den Bereichen der Gen-\nder-Forschung anzureichern. Dies umfasst z.B. Kenntnisse von Hierarchisierungs- und\nDiskriminierungsprozessen sowie Wissen um Formen der Naturalisierung und Normali-\nsierung von Geschlecht als auch anderer, damit vernetzter gesellschaftlicher Katego-\nrien sowie das Verständnis von disziplinspezifischen Methoden und kritischen Analyse-\nverfahren.\n9",
+      "tableRows": [
+        [
+          "Communications 5.3 System Theory",
+          "VO + KS 2 + 2 3 + 3"
+        ],
+        [
+          "5.4 Communication Systems Engineering",
+          "VO + KS 2 + 2 3 + 3"
+        ],
+        [
+          "5.5 Measurement-, Sensor- and Actuator Technology",
+          "VO + KS 2 + 2 3 + 3"
+        ],
+        [
+          "5.6 Control Engineering",
+          "VO + KS 2 + 2 3 + 3"
+        ],
+        [
+          "Summe: 24",
+          "36"
+        ],
+        [
+          "6 Bachelor´s 6.1 Seminar",
+          "SE",
+          "2",
+          "3"
+        ],
+        [
+          "6.2 Project",
+          "PR",
+          "2",
+          "3"
+        ],
+        [
+          "6.3 Bachelor Thesis",
+          "4"
+        ],
+        [
+          "Summe: 4",
+          "10"
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "section": "other",
+      "text": "(3) Die gebundenen Wahlfächer sind der folgenden Tabelle zu entnehmen:\nTabelle 3: Gebundene Wahlfächer\nLV-Art ECTS-AP\n9999999 7 Labs 7.1 Wahl von Laborübungen aus dem Angebot der In- KS 12\nRobotics and AI formationstechnik, sowie zu Robotics & AI\nSumme: 12\n1\n8 Specialization Wahl von 2 Spezialisierungen , darin Wahl von\nLehrveranstaltungen im Umfang von 12 ECTS\n8.1 Robotics & AI Applications VO/VI/UE/KS\n8.2 Design and Modeling Tools for Robotics 2 x 12\n8.3 Autonomous Systems and Networks\n8.4 Feminist Science/Gender Studies\nSumme: 24\n§ 10 Freie Wahlfächer\n(1) Freie Wahlfächer sind jene Fächer, die Studierende frei aus dem Lehrangebot aner-\nkannter in- und ausländischer Universitäten wählen können. Lehrveranstaltungen, die\nzur Erlangung der Studienberechtigung oder zur Erlangung der allgemeinen bzw. be-\nsonderen Universitätsreife absolviert wurden, sind davon ausgenommen.\n(2) Es sind 10 ECTS-AP an freien Wahlfächern zu absolvieren.\n(3) Im Fall von Lehrveranstaltungen, die an anderen anerkannten in- oder ausländischen\npostsekundären Bildungseinrichtungen absolviert wurden, entscheidet die zuständige\nStudienprogrammleitern bzw. der zuständige Studienprogrammleiter, ob eine Aner-\nkennung als freies Wahlfach für das gewählte Studium wissenschaftlich oder im Hin-\nblick auf berufliche Tätigkeiten sinnvoll ist.\n§ 11 Lehrveranstaltungen mit beschränkter Zahl von Teilnehmerinnen und Teil-\nnehmern\n(1) Für die im Folgenden genannten Lehrveranstaltungen gilt die jeweilige maximale Zahl\nvon Teilnehmerinnen und Teilnehmern:\n- Kurs (KS) oder Integrierte Vorlesung (VI): 30 Personen\n- Kurs (KS) in Form eines Labors mit klassischem Laborcharakter; im speziellen\nwenn das Arbeiten mit/an Geräten im Labor erforderlich ist: 12 Personen\n- Praktikum (PR): 20 Personen\n- Seminar (SE): 20 Personen\n- Übungen (UE): 25 Personen\n- VI Stochastics for Engineers und VI Statistical Learning: 25 Personen\n1\nZuordnungen einzelner Lehrveranstaltungen zu den Spezialisierungen erfolgen durch die Studienpro-\ngrammleiterin oder den Studienprogrammleiter nach Absprache mit den involvierten Organisations-\neinheiten und der Curricularkommission im Campus-System.\n10",
+      "tableRows": [
+        [
+          "9999999 7 Labs",
+          "7.1 Wahl von Laborübungen aus dem Angebot der In-",
+          "KS",
+          "12"
+        ],
+        [
+          "Robotics and AI",
+          "formationstechnik, sowie zu Robotics & AI"
+        ],
+        [
+          "8 Specialization",
+          "Wahl von 2 Spezialisierungen , darin Wahl von"
+        ],
+        [
+          "8.1 Robotics & AI Applications",
+          "VO/VI/UE/KS"
+        ],
+        [
+          "8.2 Design and Modeling Tools for Robotics",
+          "2 x 12"
+        ]
+      ]
+    },
+    {
+      "page": 11,
+      "section": "prerequisites",
+      "text": "(2) Wenn bei diesen Lehrveranstaltungen die Zahl der Anmeldungen die Zahl der vorhan-\ndenen Plätze übersteigt, erfolgt die Aufnahme nach folgendem Verfahren:\na) Studierende, deren Curriculum die betreffende Lehrveranstaltung als Pflicht-\nfach bzw. als gebundenes Wahlfach vorsieht, werden bevorzugt aufgenom-\nmen.\nb) Sollte die Zahl der Anmeldungen dennoch die Zahl der verfügbaren Plätze\nübersteigen, erfolgt die Reihung anhand der bereits erworbenen ECTS-AP des\nCurriculums, das die betreffende Lehrveranstaltung als Pflicht- bzw. gebun-\ndenes Wahlfach vorsieht. Eine höhere Gesamtsumme wird bevorzugt gereiht.\n(3) Nach Maßgabe der didaktischen Erfordernisse sowie der Verfügbarkeit räumlicher, bud-\ngetärer und sonstiger Ressourcen können von der Studienprogrammleiterin bzw. dem\nStudienprogrammleiter davon abweichende maximale Zahlen von Teilnehmerinnen und\nTeilnehmern festgelegt werden.\n§ 12 Lehrveranstaltungen mit besonderen Anmeldungsvoraussetzungen\n(1) Die Anmeldung zu den Lehrveranstaltungen 4.1 Introduction to Artificial Intelligence I\nund 4.2 Introduction to Artificial Intelligence II setzt die positive Beurteilung der\nStEOP-Lehrveranstaltungen 1.1 Introduction to the Robotics and Artificial Intelligence\nProgram, 1.2 Physics for Engineers: Kinematics, Dynamics and Thermodynamics sowie\n3.1 Introduction to Structured and Object-based Programming voraus.\n(2) Die Anmeldung zu Laborübungen aus dem Angebot der Informationstechnik, sowie zu\nRobotics & AI (siehe § 9 (3), Tabelle 3, 7.1) setzt die positive Beurteilung der StEOP-\nLehrveranstaltungen 1.1 Introduction to the Robotics and Artificial Intelligence Pro-\ngram, 1.2 Physics for Engineers: Kinematics, Dynamics and Thermodynamics sowie 3.1\nIntroduction to Structured and Object-based Programming voraus. Ausgenommen sind\ndie beiden Labore “Basic Lab: Introduction to Robotics” und “Basic Lab: Introduction\nto AI”.\n§ 13 Bachelorarbeit\n(1) Bachelorarbeiten sind eigenständige schriftliche Arbeiten, die im Rahmen von Lehrver-\nanstaltungen abzufassen sind.\n(2) Eine Bachelorarbeit wird zusätzlich zur Lehrveranstaltung, in deren Rahmen sie ver-\nfasst wird, mit 4 ECTS-AP bewertet. Die Bachelorarbeit ist ergänzend zu den 2 Lehr-\nveranstaltungen (Seminar und Project), die im Fach Bachelor´s Thesis and Seminar zu\nabsolvieren sind, im Rahmen einer der beiden Lehrveranstaltungen zu verfassen.\n§ 14 Verwendung von anderen Sprachen als Englisch\nLehrveranstaltungen sowie mündliche und schriftliche Prüfungen des Bachelorstudiums\nwerden grundsätzlich in englischer Sprache abgehalten. Die Bachelorarbeit sowie andere\nschriftliche Arbeiten sind in englischer Sprache zu verfassen.\n11",
+      "tableRows": []
+    },
+    {
+      "page": 12,
+      "section": "other",
+      "text": "§ 15 Prüfungsordnung\n(1) Das Bachelorstudium Robotics and Artificial Intelligence wird durch die positive Absol-\nvierung der folgenden Teile abgeschlossen:\na. der Lehrveranstaltungen der Pflichtfächer, der gebundenen Wahlfächer und\nder freien Wahlfächer (§§ 9-11),\nb. der Bachelorarbeit (§ 13).\n(2) Vorlesungsprüfungen finden am bzw. nach Ende der Vorlesungen in Form eines einzigen\nPrüfungsaktes statt.\n(3) Alle anderen Lehrveranstaltungsarten haben prüfungsimmanenten Charakter. Es be-\nsteht Anwesenheitspflicht.\n(4) Die Lehrveranstaltungsleiterin/der Lehrveranstaltungsleiter hat gemäß Satzung die\nStudierenden vor Beginn jedes Semesters über die jeweiligen Prüfungs- und Beurtei-\nlungsmodalitäten der Lehrveranstaltung zu informieren.\n(5) Für die Durchführung und Wiederholung von Prüfungen gelten die Bestimmungen der\nSatzung der Universität Klagenfurt und des Universitätsgesetzes in der jeweils gelten-\nden Fassung.\n§ 16 In-Kraft-Treten\n(1) Dieses Curriculum tritt nach der Kundmachung im Mitteilungsblatt der Universität Kla-\ngenfurt mit 1. Oktober 2022 in Kraft und gilt für alle Studierenden, die ab dem Win-\ntersemester 2022/2023 ihr Bachelorstudium beginnen.\n(2) Die nicht-strukturellen Änderungen des Curriculums, verlautbart im Mitteilungsblatt\nder Universität Klagenfurt vom 19.06.2026, 19. Stück, Nr. 115.1, treten mit 1. Oktober\n2026 in Kraft. Alle Studierenden des Bachelorstudiums sind ab dem Zeitpunkt des In-\nKraft-Tretens dem geänderten Curriculum unterstellt.\n12",
+      "tableRows": []
+    },
+    {
+      "page": 13,
+      "section": "appendix",
+      "text": "ANHANG Unverbindlicher empfohlener Studienverlauf\nSemester 1 LV-Art ECTS-AP\n1.1 Introduction to the Robotics and Artificial Intelligence Program (StEOP) VI 0,5\n1.2 Physics for Engineers: Kinematics, Dynamics and Thermodynamics\nVI 6\n(StEOP)\n1.3 Introduction to Robotics VO 3\n2.1 Analysis 1 for Engineers VO + UE 7,5 + 3\n3.1 Introduction to Structured and Object-Based Programming (StEOP) VO + UE 2 + 4\n4.4 Responsible Robotics & AI: Ethics, Governance and Society VI 4\nSumme: 30\nSemester 2 LV-Art ECTS-AP\n1.3 Physics for Engineers: Electricity and Magnetism VO + KS 4 + 2\n2.4 Linear Algebra for Engineers VO + UE 3 + 2\n2.3 Analysis 2 for Engineers VO + UE 5 + 3\n3.3 Algorithms and Data Structures VO + UE 2 + 4\n5.1 Design of Digital Circuits VO + KS 3 + 3\nSumme: 31\nSemester 3 LV-Art ECTS-AP\n2.5 Stochastics for Engineers VI 4,5\n4.1 Introduction to Artificial Intelligence I VI 3\n5.2 Circuit Engineering VO + KS 3 + 3\n5.3 System Theory VO + KS 3 + 3\n5.4 Communication Systems Engineering VO + KS 3 + 3\n7.1 Labs KS 2 x 2\nSumme: 29,5\nSemester 4 LV-Art ECTS-AP\n3.4 Operating Systems and Computer Networks VO + UE 2 + 4\n4.1 Introduction to Artificial Intelligence II VI 3\n4.5 Symbolic AI & Logic VI 4\n4.6 Statistical Learning VI 4,5\n5.6 Control Engineering VO + KS 3 + 3\n7.1 Labs KS 2 x 2\n8.x Specialization 4\nSumme: 31,5\nSemester 5 LV-Art ECTS-AP\n3.2 Software Engineering VI 4\n4.3 Machine Learning VI 4\n5.5 Measurement-, Sensor- and Actuator Technology VO + KS 3 + 3\n13",
+      "tableRows": [
+        [
+          "Semester 1",
+          "LV-Art ECTS-AP"
+        ],
+        [
+          "1.1 Introduction to the Robotics and Artificial Intelligence Program (StEOP) VI",
+          "0,5"
+        ],
+        [
+          "VI",
+          "6"
+        ],
+        [
+          "1.3 Introduction to Robotics",
+          "VO",
+          "3"
+        ],
+        [
+          "2.1 Analysis 1 for Engineers",
+          "VO + UE 7,5 + 3"
+        ],
+        [
+          "3.1 Introduction to Structured and Object-Based Programming (StEOP)",
+          "VO + UE 2 + 4"
+        ],
+        [
+          "4.4 Responsible Robotics & AI: Ethics, Governance and Society",
+          "VI",
+          "4"
+        ],
+        [
+          "Semester 2",
+          "LV-Art ECTS-AP"
+        ],
+        [
+          "1.3 Physics for Engineers: Electricity and Magnetism",
+          "VO + KS 4 + 2"
+        ],
+        [
+          "2.4 Linear Algebra for Engineers",
+          "VO + UE 3 + 2"
+        ],
+        [
+          "2.3 Analysis 2 for Engineers",
+          "VO + UE 5 + 3"
+        ],
+        [
+          "3.3 Algorithms and Data Structures",
+          "VO + UE 2 + 4"
+        ],
+        [
+          "5.1 Design of Digital Circuits",
+          "VO + KS 3 + 3"
+        ],
+        [
+          "Semester 3",
+          "LV-Art ECTS-AP"
+        ],
+        [
+          "2.5 Stochastics for Engineers",
+          "VI",
+          "4,5"
+        ],
+        [
+          "4.1 Introduction to Artificial Intelligence I",
+          "VI",
+          "3"
+        ],
+        [
+          "5.2 Circuit Engineering",
+          "VO + KS 3 + 3"
+        ],
+        [
+          "5.3 System Theory",
+          "VO + KS 3 + 3"
+        ],
+        [
+          "5.4 Communication Systems Engineering",
+          "VO + KS 3 + 3"
+        ],
+        [
+          "7.1 Labs",
+          "KS",
+          "2 x 2"
+        ],
+        [
+          "Semester 4",
+          "LV-Art ECTS-AP"
+        ],
+        [
+          "3.4 Operating Systems and Computer Networks",
+          "VO + UE 2 + 4"
+        ],
+        [
+          "4.1 Introduction to Artificial Intelligence II",
+          "VI",
+          "3"
+        ],
+        [
+          "4.5 Symbolic AI & Logic",
+          "VI",
+          "4"
+        ],
+        [
+          "4.6 Statistical Learning",
+          "VI",
+          "4,5"
+        ],
+        [
+          "5.6 Control Engineering",
+          "VO + KS 3 + 3"
+        ],
+        [
+          "7.1 Labs",
+          "KS",
+          "2 x 2"
+        ],
+        [
+          "8.x Specialization",
+          "4"
+        ],
+        [
+          "Semester 5",
+          "LV-Art ECTS-AP"
+        ],
+        [
+          "3.2 Software Engineering",
+          "VI",
+          "4"
+        ],
+        [
+          "4.3 Machine Learning",
+          "VI",
+          "4"
+        ],
+        [
+          "5.5 Measurement-, Sensor- and Actuator Technology",
+          "VO + KS 3 + 3"
+        ]
+      ]
+    },
+    {
+      "page": 14,
+      "section": "other",
+      "text": "7.1 Lab KS 2\n8.x Specialization 8\nFree Electives 6\nSumme: 30\nSemester 6 LV-Art ECTS-AP\n6.1 Seminar SE 3\n6.2 Project PR 3\n6.3 Bachelor Thesis 4\n7.1 Lab KS 2\n8.x Specialization 12\nFree Electives 4\nSumme: 28\n14",
+      "tableRows": [
+        [
+          "7.1 Lab",
+          "KS",
+          "2"
+        ],
+        [
+          "8.x Specialization",
+          "8"
+        ],
+        [
+          "Free Electives",
+          "6"
+        ],
+        [
+          "Semester 6",
+          "LV-Art ECTS-AP"
+        ],
+        [
+          "6.1 Seminar",
+          "SE",
+          "3"
+        ],
+        [
+          "6.2 Project",
+          "PR",
+          "3"
+        ],
+        [
+          "6.3 Bachelor Thesis",
+          "4"
+        ],
+        [
+          "7.1 Lab",
+          "KS",
+          "2"
+        ],
+        [
+          "8.x Specialization",
+          "12"
+        ],
+        [
+          "Free Electives",
+          "4"
+        ]
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "title": "Introduction to the Robotics and Artificial Intelligence Program (LV der StEOP)",
+      "courseType": "VI",
+      "ects": 0.5,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "1 Robotics | 1.1 Introduction to the Robotics and Artificial Intelli- VI | 1 | 0,5 | gence Program (LV der StEOP)",
+      "reviewRequired": true
+    },
+    {
+      "title": "Physics for Engineers: Kinematics, Dynamics and Thermodynamics (LV der StEOP)",
+      "courseType": "VI",
+      "ects": 6,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "1.2 Physics for Engineers: Kinematics, Dynamics and | VI | 4 | 6",
+      "reviewRequired": true
+    },
+    {
+      "title": "Physics for Engineers: Electricity and Magnetism",
+      "courseType": "VO+KS",
+      "ects": 6,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "1.3 Physics for Engineers: Electricity and Magnetism | VO + KS 3 + 2 4 + 2",
+      "reviewRequired": true
+    },
+    {
+      "title": "Introduction to Robotics",
+      "courseType": "VO",
+      "ects": 3,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "1.4 Introduction to Robotics | VO | 2 | 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Analysis 1 for Engineers",
+      "courseType": "VO+UE",
+      "ects": 10.5,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "2 Mathematics 2.1 Analysis 1 for Engineers | VO + UE 5 + 2 7,5 + 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Analysis 2 for Engineers",
+      "courseType": "VO+UE",
+      "ects": 8,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "2.3 Analysis 2 for Engineers | VO + UE 4 + 2 5 + 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Linear Algebra for Engineers",
+      "courseType": "VO+UE",
+      "ects": 5,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "2.4 Linear Algebra for Engineers | VO + UE 2,5 + 1 3 + 2",
+      "reviewRequired": true
+    },
+    {
+      "title": "Stochastics for Engineers",
+      "courseType": "VI",
+      "ects": 4.5,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "2.5 Stochastics for Engineers | VI | 3 | 4,5",
+      "reviewRequired": true
+    },
+    {
+      "title": "Introduction to Structured and Object-based Programming (LV der StEOP)",
+      "courseType": "VO+UE",
+      "ects": 6,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "3 Computer | 3.1 Introduction to Structured and Object-based | VO + UE 2 + 2 2 + 4 | Programming (LV der StEOP)",
+      "reviewRequired": true
+    },
+    {
+      "title": "Software Engineering",
+      "courseType": "VI",
+      "ects": 4,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "3.2 Software Engineering | VI | 2 | 4",
+      "reviewRequired": true
+    },
+    {
+      "title": "Algorithms and Data Structures",
+      "courseType": "VO+UE",
+      "ects": 6,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "3.3 Algorithms and Data Structures | VO + UE 2 + 2 2 + 4",
+      "reviewRequired": true
+    },
+    {
+      "title": "Operating Systems and Computer Networks",
+      "courseType": "VO+UE",
+      "ects": 6,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "3.4 Operating Systems and Computer Networks | VO + UE 2 + 2 2 + 4",
+      "reviewRequired": true
+    },
+    {
+      "title": "Introduction to Artificial Intelligence I",
+      "courseType": "VI",
+      "ects": 3,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "4 Artificial | 4.1 Introduction to Artificial Intelligence I | VI | 2 | 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Introduction to Artificial Intelligence II",
+      "courseType": "VI",
+      "ects": 3,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "4.2 Introduction to Artificial Intelligence II | VI | 2 | 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Machine Learning",
+      "courseType": "VI",
+      "ects": 4,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "4.3 Machine Learning | VI | 2 | 4",
+      "reviewRequired": true
+    },
+    {
+      "title": "Responsible Robotics & AI: Ethics, Governance and Society",
+      "courseType": "VI",
+      "ects": 4,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "4.4 Responsible Robotics & AI: Ethics, Governance and | VI | 2 | 4",
+      "reviewRequired": true
+    },
+    {
+      "title": "Symbolic Artificial Intelligence and Logic",
+      "courseType": "VI",
+      "ects": 4,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "4.5 Symbolic Artificial Intelligence and Logic | VI | 2 | 4",
+      "reviewRequired": true
+    },
+    {
+      "title": "Statistical Learning",
+      "courseType": "VI",
+      "ects": 4.5,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "4.6 Statistical Learning | VI | 3 | 4,5",
+      "reviewRequired": true
+    },
+    {
+      "title": "Design of Digital Circuits",
+      "courseType": "VO+KS",
+      "ects": 6,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "5 Information 5.1 Design of Digital Circuits | VO + KS 2 + 2 3 + 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Circuit Engineering",
+      "courseType": "VO+KS",
+      "ects": 6,
+      "requirementKind": "mandatory",
+      "page": 8,
+      "section": "other",
+      "sourceExcerpt": "5.2 Circuit Engineering | VO + KS 2 + 2 3 + 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "System Theory",
+      "courseType": "VO+KS",
+      "ects": 6,
+      "requirementKind": "mandatory",
+      "page": 9,
+      "section": "other",
+      "sourceExcerpt": "Communications 5.3 System Theory | VO + KS 2 + 2 3 + 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Communication Systems Engineering",
+      "courseType": "VO+KS",
+      "ects": 6,
+      "requirementKind": "mandatory",
+      "page": 9,
+      "section": "other",
+      "sourceExcerpt": "5.4 Communication Systems Engineering | VO + KS 2 + 2 3 + 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Measurement-, Sensor- and Actuator Technology",
+      "courseType": "VO+KS",
+      "ects": 6,
+      "requirementKind": "mandatory",
+      "page": 9,
+      "section": "other",
+      "sourceExcerpt": "5.5 Measurement-, Sensor- and Actuator Technology | VO + KS 2 + 2 3 + 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Control Engineering",
+      "courseType": "VO+KS",
+      "ects": 6,
+      "requirementKind": "mandatory",
+      "page": 9,
+      "section": "other",
+      "sourceExcerpt": "5.6 Control Engineering | VO + KS 2 + 2 3 + 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Seminar",
+      "courseType": "SE",
+      "ects": 3,
+      "requirementKind": "mandatory",
+      "page": 9,
+      "section": "other",
+      "sourceExcerpt": "6 Bachelor´s 6.1 Seminar | SE | 2 | 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Project",
+      "courseType": "PR",
+      "ects": 3,
+      "requirementKind": "mandatory",
+      "page": 9,
+      "section": "other",
+      "sourceExcerpt": "6.2 Project | PR | 2 | 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Bachelor Thesis",
+      "ects": 4,
+      "requirementKind": "mandatory",
+      "page": 9,
+      "section": "other",
+      "sourceExcerpt": "6.3 Bachelor Thesis | 4",
+      "reviewRequired": true
+    },
+    {
+      "title": "Wahl von Laborübungen aus dem Angebot der Informationstechnik, sowie zu Robotics & AI",
+      "courseType": "KS",
+      "ects": 12,
+      "requirementKind": "elective",
+      "page": 10,
+      "section": "other",
+      "sourceExcerpt": "9999999 7 Labs | 7.1 Wahl von Laborübungen aus dem Angebot der In- | KS | 12 | formationstechnik, sowie zu Robotics & AI",
+      "reviewRequired": true
+    },
+    {
+      "title": "Design and Modeling Tools for Robotics",
+      "ects": 12,
+      "requirementKind": "elective",
+      "page": 10,
+      "section": "other",
+      "sourceExcerpt": "8.2 Design and Modeling Tools for Robotics | 2 x 12",
+      "reviewRequired": true
+    },
+    {
+      "title": "Introduction to the Robotics and Artificial Intelligence Program (StEOP)",
+      "courseType": "VI",
+      "ects": 0.5,
+      "semester": 5,
+      "requirementKind": "unknown",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "1.1 Introduction to the Robotics and Artificial Intelligence Program (StEOP) VI | 0,5",
+      "reviewRequired": true
+    },
+    {
+      "title": "Introduction to Robotics",
+      "courseType": "VO",
+      "ects": 3,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "1.3 Introduction to Robotics | VO | 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Analysis 1 for Engineers",
+      "courseType": "VO+UE",
+      "ects": 10.5,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "2.1 Analysis 1 for Engineers | VO + UE 7,5 + 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Introduction to Structured and Object-Based Programming (StEOP)",
+      "courseType": "VO+UE",
+      "ects": 6,
+      "semester": 5,
+      "requirementKind": "unknown",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "3.1 Introduction to Structured and Object-Based Programming (StEOP) | VO + UE 2 + 4",
+      "reviewRequired": true
+    },
+    {
+      "title": "Responsible Robotics & AI: Ethics, Governance and Society",
+      "courseType": "VI",
+      "ects": 4,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "4.4 Responsible Robotics & AI: Ethics, Governance and Society | VI | 4",
+      "reviewRequired": true
+    },
+    {
+      "title": "Physics for Engineers: Electricity and Magnetism",
+      "courseType": "VO+KS",
+      "ects": 6,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "1.3 Physics for Engineers: Electricity and Magnetism | VO + KS 4 + 2",
+      "reviewRequired": true
+    },
+    {
+      "title": "Linear Algebra for Engineers",
+      "courseType": "VO+UE",
+      "ects": 5,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "2.4 Linear Algebra for Engineers | VO + UE 3 + 2",
+      "reviewRequired": true
+    },
+    {
+      "title": "Analysis 2 for Engineers",
+      "courseType": "VO+UE",
+      "ects": 8,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "2.3 Analysis 2 for Engineers | VO + UE 5 + 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Algorithms and Data Structures",
+      "courseType": "VO+UE",
+      "ects": 6,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "3.3 Algorithms and Data Structures | VO + UE 2 + 4",
+      "reviewRequired": true
+    },
+    {
+      "title": "Design of Digital Circuits",
+      "courseType": "VO+KS",
+      "ects": 6,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "5.1 Design of Digital Circuits | VO + KS 3 + 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Stochastics for Engineers",
+      "courseType": "VI",
+      "ects": 4.5,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "2.5 Stochastics for Engineers | VI | 4,5",
+      "reviewRequired": true
+    },
+    {
+      "title": "Introduction to Artificial Intelligence I",
+      "courseType": "VI",
+      "ects": 3,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "4.1 Introduction to Artificial Intelligence I | VI | 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Circuit Engineering",
+      "courseType": "VO+KS",
+      "ects": 6,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "5.2 Circuit Engineering | VO + KS 3 + 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "System Theory",
+      "courseType": "VO+KS",
+      "ects": 6,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "5.3 System Theory | VO + KS 3 + 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Communication Systems Engineering",
+      "courseType": "VO+KS",
+      "ects": 6,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "5.4 Communication Systems Engineering | VO + KS 3 + 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Labs",
+      "courseType": "KS",
+      "ects": 2,
+      "semester": 5,
+      "requirementKind": "unknown",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "7.1 Labs | KS | 2 x 2",
+      "reviewRequired": true
+    },
+    {
+      "title": "Operating Systems and Computer Networks",
+      "courseType": "VO+UE",
+      "ects": 6,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "3.4 Operating Systems and Computer Networks | VO + UE 2 + 4",
+      "reviewRequired": true
+    },
+    {
+      "title": "Introduction to Artificial Intelligence II",
+      "courseType": "VI",
+      "ects": 3,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "4.1 Introduction to Artificial Intelligence II | VI | 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Symbolic AI & Logic",
+      "courseType": "VI",
+      "ects": 4,
+      "semester": 5,
+      "requirementKind": "unknown",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "4.5 Symbolic AI & Logic | VI | 4",
+      "reviewRequired": true
+    },
+    {
+      "title": "Statistical Learning",
+      "courseType": "VI",
+      "ects": 4.5,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "4.6 Statistical Learning | VI | 4,5",
+      "reviewRequired": true
+    },
+    {
+      "title": "Control Engineering",
+      "courseType": "VO+KS",
+      "ects": 6,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "5.6 Control Engineering | VO + KS 3 + 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Software Engineering",
+      "courseType": "VI",
+      "ects": 4,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "3.2 Software Engineering | VI | 4",
+      "reviewRequired": true
+    },
+    {
+      "title": "Machine Learning",
+      "courseType": "VI",
+      "ects": 4,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "4.3 Machine Learning | VI | 4",
+      "reviewRequired": true
+    },
+    {
+      "title": "Measurement-, Sensor- and Actuator Technology",
+      "courseType": "VO+KS",
+      "ects": 6,
+      "semester": 5,
+      "requirementKind": "mandatory",
+      "page": 13,
+      "section": "appendix",
+      "sourceExcerpt": "5.5 Measurement-, Sensor- and Actuator Technology | VO + KS 3 + 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Lab",
+      "courseType": "KS",
+      "ects": 2,
+      "semester": 6,
+      "requirementKind": "unknown",
+      "page": 14,
+      "section": "other",
+      "sourceExcerpt": "7.1 Lab | KS | 2",
+      "reviewRequired": true
+    },
+    {
+      "title": "Seminar",
+      "courseType": "SE",
+      "ects": 3,
+      "semester": 6,
+      "requirementKind": "mandatory",
+      "page": 14,
+      "section": "other",
+      "sourceExcerpt": "6.1 Seminar | SE | 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Project",
+      "courseType": "PR",
+      "ects": 3,
+      "semester": 6,
+      "requirementKind": "mandatory",
+      "page": 14,
+      "section": "other",
+      "sourceExcerpt": "6.2 Project | PR | 3",
+      "reviewRequired": true
+    },
+    {
+      "title": "Bachelor Thesis",
+      "ects": 4,
+      "semester": 6,
+      "requirementKind": "mandatory",
+      "page": 14,
+      "section": "other",
+      "sourceExcerpt": "6.3 Bachelor Thesis | 4",
+      "reviewRequired": true
+    }
+  ],
+  "warnings": [
+    "Course and requirement rows are locally extracted candidates. Verify table reading and the applicable curriculum before treating them as binding requirements.",
+    "Scanned pages are not OCR processed.",
+    "The PDF lists an amendment effective 2026-10-01; verify the amendment and any transition rules for the student's cohort."
+  ]
+}

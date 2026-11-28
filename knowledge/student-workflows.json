@@ -1,0 +1,282 @@
+{
+  "workflows": [
+    {
+      "id": "wifi",
+      "routeIds": [
+        "visitenkarte"
+      ],
+      "triggers": [
+        "wifi",
+        "wi-fi",
+        "wlan",
+        "wireless",
+        "internet password",
+        "wlan passwort",
+        "wlan access code",
+        "вай фай",
+        "вайфай",
+        "пароль сети",
+        "connect to university wifi",
+        "connect to campus wifi",
+        "подключиться к wifi",
+        "подключиться к вайфаю",
+        "подключиться к вай фай"
+      ],
+      "answer": {
+        "en": "Open **Meine Visitenkarte** in the left menu. Choose **WLAN Passwort und weitere Informationen**, find **WLAN Access Code**, then click **Anzeigen** yourself. You will see the credentials on your screen. Campus Copilot will not read or send them. Follow the university's current network instructions for your device.",
+        "de": "Öffne links **Meine Visitenkarte**. Wähle **WLAN Passwort und weitere Informationen**, suche **WLAN Access Code** und klicke selbst auf **Anzeigen**. Die Zugangsdaten erscheinen auf deinem Bildschirm. Campus Copilot liest oder übermittelt sie nicht. Beachte die aktuellen Netzwerkanleitungen der Universität.",
+        "ru": "Откройте слева **Meine Visitenkarte**. Выберите **WLAN Passwort und weitere Informationen**, найдите **WLAN Access Code** и сами нажмите **Anzeigen**. Данные появятся на экране. Campus Copilot не читает и не передаёт их. Подключите устройство по актуальной инструкции университета."
+      }
+    },
+    {
+      "id": "grades",
+      "routeIds": [
+        "results"
+      ],
+      "triggers": [
+        "grade",
+        "grades",
+        "result",
+        "results",
+        "transcript",
+        "exam result",
+        "note",
+        "noten",
+        "prüfungsergebnis",
+        "оценк",
+        "результат экзамена",
+        "балл"
+      ],
+      "answer": {
+        "en": "Open **Meine Prüfungsleistungen** in the left menu. It shows completed assessments, grades, and earned ECTS where available. Registered upcoming exams are listed separately under **Meine Prüfungen**.",
+        "de": "Öffne links **Meine Prüfungsleistungen**. Dort stehen abgeschlossene Prüfungsleistungen, Noten und gegebenenfalls erworbene ECTS. Angemeldete bevorstehende Prüfungen findest du getrennt unter **Meine Prüfungen**.",
+        "ru": "Откройте слева **Meine Prüfungsleistungen**. Там отображаются завершённые экзамены, оценки и полученные ECTS, если они указаны. На предстоящие экзамены запись видна отдельно в **Meine Prüfungen**."
+      }
+    },
+    {
+      "id": "library",
+      "routeIds": [
+        "settings"
+      ],
+      "triggers": [
+        "library access",
+        "library registration",
+        "after hours library",
+        "bibliothek zugang",
+        "bibliothekszugang",
+        "extended library",
+        "библиотек",
+        "доступ в библиотеку"
+      ],
+      "answer": {
+        "en": "Open **Meine Einstellungen** and look for the library-access registration option. The reported activation time and eligibility can vary, so check the current notice in Campus or with the library before relying on after-hours access. The student card may be needed.",
+        "de": "Öffne **Meine Einstellungen** und suche die Anmeldemöglichkeit für den Bibliothekszugang. Aktivierungsdauer und Voraussetzungen können variieren; prüfe den aktuellen Hinweis in Campus oder bei der Bibliothek, bevor du dich auf einen Zugang außerhalb der Öffnungszeiten verlässt. Die Studierendenkarte kann erforderlich sein.",
+        "ru": "Откройте **Meine Einstellungen** и найдите регистрацию доступа в библиотеку. Срок активации и условия могут меняться, поэтому уточните актуальную информацию в Campus или библиотеке, прежде чем рассчитывать на доступ вне обычных часов. Может понадобиться студенческий билет."
+      }
+    },
+    {
+      "id": "enrollment-document",
+      "routeIds": [
+        "confirmations"
+      ],
+      "triggers": [
+        "enrollment confirmation",
+        "proof of enrollment",
+        "study confirmation",
+        "studienbestätigung",
+        "studienblatt",
+        "enrollment document",
+        " справка",
+        "подтверждение обучения",
+        "справка об обучении",
+        "документ о зачислении"
+      ],
+      "answer": {
+        "en": "Open **Meine Bestätigungen**, choose the relevant semester if asked, and download the listed **Studienbestätigung** or **Studienblatt**. These documents serve different purposes; confirm which one the requesting institution needs. I can't determine legal or immigration sufficiency from the portal label alone.",
+        "de": "Öffne **Meine Bestätigungen**, wähle bei Bedarf das Semester und lade die passende **Studienbestätigung** oder das **Studienblatt** herunter. Die Dokumente haben unterschiedliche Zwecke. Kläre mit der anfragenden Stelle, welches Dokument sie benötigt; aus der Bezeichnung allein lässt sich keine rechtliche Eignung ableiten.",
+        "ru": "Откройте **Meine Bestätigungen**, при необходимости выберите семестр и скачайте нужный документ: **Studienbestätigung** или **Studienblatt**. У них разное назначение. Уточните, какой документ нужен запрашивающей организации; по названию нельзя определить его юридическую достаточность."
+      }
+    },
+    {
+      "id": "timetable-export",
+      "routeIds": [
+        "appointments"
+      ],
+      "triggers": [
+        "export timetable",
+        "export schedule",
+        "calendar export",
+        "add to calendar",
+        "google calendar",
+        "outlook calendar",
+        "stundenplan export",
+        "meine termine export",
+        "экспорт расписания",
+        "экспорт календаря",
+        "добавить расписание"
+      ],
+      "answer": {
+        "en": "Open **Meine Termine**, choose the list, week, or month view, then use **Export** near the top of the page. Import the downloaded calendar data into your calendar app. The available format is shown by the current Campus interface.",
+        "de": "Öffne **Meine Termine**, wähle Listen-, Wochen- oder Monatsansicht und nutze oben **Export**. Importiere die heruntergeladenen Kalenderdaten in deine Kalender-App. Das verfügbare Format zeigt die aktuelle Campus-Oberfläche.",
+        "ru": "Откройте **Meine Termine**, выберите вид списка, недели или месяца и нажмите **Export** в верхней части страницы. Импортируйте полученные календарные данные в своё приложение. Доступный формат покажет интерфейс Campus."
+      }
+    },
+    {
+      "id": "course-registration",
+      "routeIds": [
+        "registration"
+      ],
+      "triggers": [
+        "register for course",
+        "course registration",
+        "enroll in course",
+        "course offerings",
+        "lv anmeldung",
+        "lehrveranstaltung anmelden",
+        "kurs anmelden",
+        "für kurs anmelden",
+        "записаться на курс",
+        "регистрация на курс",
+        "запись на курс"
+      ],
+      "answer": {
+        "en": "Open **Services → LV Anmeldung** and select the actual academic semester. Find the course, check its official components and available groups, then complete registration yourself in Campus. **Meine LVs** shows courses you are already registered for. Course registration does not automatically register you for an exam.",
+        "de": "Öffne **Services → LV Anmeldung** und wähle das tatsächliche Semester. Suche die Lehrveranstaltung, prüfe ihre offiziellen Bestandteile und verfügbaren Gruppen und melde dich selbst in Campus an. **Meine LVs** zeigt bereits belegte Lehrveranstaltungen. Eine LV-Anmeldung ist keine Prüfungsanmeldung.",
+        "ru": "Откройте **Services → LV Anmeldung** и выберите нужный семестр. Найдите курс, проверьте его официальные компоненты и доступные группы, затем запишитесь самостоятельно в Campus. **Meine LVs** показывает курсы, на которые вы уже записаны. Запись на курс не записывает вас на экзамен."
+      }
+    },
+    {
+      "id": "exam-registration",
+      "routeIds": [
+        "exam-registration"
+      ],
+      "triggers": [
+        "register for exam",
+        "exam registration",
+        "sign up for exam",
+        "prüfungsanmeldung",
+        "prüfung anmelden",
+        "экзамен зарегистр",
+        "записаться на экзамен",
+        "регистрация на экзамен"
+      ],
+      "answer": {
+        "en": "Open **Services → Prüfungsanmeldung**, choose the relevant semester and exam, and complete the registration yourself. Then check **Meine Prüfungen** to see registered exams. Completed grades are under **Meine Prüfungsleistungen**. Course registration alone does not register you for an exam.",
+        "de": "Öffne **Services → Prüfungsanmeldung**, wähle Semester und Prüfung und führe die Anmeldung selbst durch. Kontrolliere anschließend **Meine Prüfungen**. Abgeschlossene Noten stehen unter **Meine Prüfungsleistungen**. Eine LV-Anmeldung ersetzt keine Prüfungsanmeldung.",
+        "ru": "Откройте **Services → Prüfungsanmeldung**, выберите семестр и экзамен и выполните запись самостоятельно. Затем проверьте **Meine Prüfungen**. Завершённые оценки находятся в **Meine Prüfungsleistungen**. Запись на курс не заменяет запись на экзамен."
+      }
+    },
+    {
+      "id": "my-courses",
+      "routeIds": [
+        "my-lvs"
+      ],
+      "triggers": [
+        "my courses",
+        "registered courses",
+        "my lvs",
+        "moodle",
+        "course actions",
+        "meine lvs",
+        "мои курсы",
+        "мои занятия",
+        "моудл"
+      ],
+      "answer": {
+        "en": "Open **Meine LVs** to view courses you are registered for and select the semester. Course details and ECTS may be shown there. Where available, open **Aktionen** and choose Moodle. To find courses you have not registered for yet, use **LV Anmeldung**.",
+        "de": "Öffne **Meine LVs** und wähle das Semester, um deine angemeldeten Lehrveranstaltungen zu sehen. Dort können auch Details und ECTS stehen. Falls verfügbar, öffne **Aktionen** und wähle Moodle. Noch nicht belegte Angebote findest du unter **LV Anmeldung**.",
+        "ru": "Откройте **Meine LVs** и выберите семестр, чтобы увидеть курсы, на которые вы записаны. Там также могут отображаться сведения и ECTS. Если доступно, откройте **Aktionen** и выберите Moodle. Курсы, на которые вы ещё не записались, ищите в **LV Anmeldung**."
+      }
+    },
+    {
+      "id": "course-components",
+      "routeIds": [
+        "registration"
+      ],
+      "triggers": [
+        "vo",
+        "ks",
+        "ue",
+        "tu",
+        "se",
+        "lecture and exercise",
+        "course component",
+        "alternative group",
+        "alternative groups",
+        "gruppe",
+        "gruppen",
+        "лекция и упражнение",
+        "групп занятий"
+      ],
+      "answer": {
+        "en": "**VO** is **Vorlesung** (lecture), **KS** is **Kurs**, **UE** is **Übung** (exercise), **TU** is **Tutorium** (tutorial), and **SE** is **Seminar**. Some courses require multiple components, while several exercise groups may be alternatives. Check the current curriculum and offering; do not register for every alternative group.",
+        "de": "**VO** bedeutet **Vorlesung**, **KS** bedeutet **Kurs**, **UE** bedeutet **Übung**, **TU** bedeutet **Tutorium** und **SE** bedeutet **Seminar**. Manche Lehrveranstaltungen haben mehrere erforderliche Bestandteile; mehrere Übungsgruppen können Alternativen sein. Prüfe Curriculum und aktuelles Angebot und melde dich nicht für jede alternative Gruppe an.",
+        "ru": "**VO** — **Vorlesung** (лекция), **KS** — **Kurs** (курс), **UE** — **Übung** (практическое занятие), **TU** — **Tutorium** (учебный практикум), **SE** — **Seminar** (семинар). Курс может включать несколько обязательных компонентов, а группы упражнений могут быть альтернативами. Проверьте актуальный учебный план и не записывайтесь во все альтернативные группы."
+      }
+    },
+    {
+      "id": "onboarding",
+      "routeIds": [
+        "visitenkarte",
+        "registration",
+        "my-lvs",
+        "appointments",
+        "my-exams",
+        "confirmations",
+        "settings"
+      ],
+      "triggers": [
+        "new student",
+        "just arrived",
+        "getting started",
+        "what should i do first",
+        "onboarding",
+        "first steps",
+        "neu an der universität",
+        "erstsemester",
+        "первокурсник",
+        "я только приехал",
+        "с чего начать",
+        "новый студент",
+        "how does the campus website work",
+        "how to use campus",
+        "how do i use the website",
+        "just got admitted",
+        "я только поступил",
+        "как пользоваться сайтом",
+        "как работает сайт",
+        "пользоваться порталом",
+        "первый курс"
+      ],
+      "answer": {
+        "en": "A useful first-week checklist:\n1. Check your programme in **Meine Visitenkarte**.\n2. Find your Wi-Fi credentials there yourself; use **Anzeigen** and keep them private.\n3. Read your applicable curriculum.\n4. Review course components and register manually in **LV Anmeldung**.\n5. Open **Meine LVs** and use **Aktionen → Moodle** where available.\n6. Check **Meine Termine** for your timetable.\n7. Register separately for exams in **Prüfungsanmeldung** when required.\n8. Find grades in **Meine Prüfungsleistungen** and official documents in **Meine Bestätigungen**.\n9. If useful, check library-access registration in **Meine Einstellungen**.",
+        "de": "Eine hilfreiche Checkliste für die erste Woche:\n1. Studienprogramm in **Meine Visitenkarte** prüfen.\n2. WLAN-Zugangsdaten dort selbst anzeigen lassen und privat halten.\n3. Das geltende Curriculum lesen.\n4. Lehrveranstaltungsbestandteile prüfen und selbst über **LV Anmeldung** anmelden.\n5. **Meine LVs** öffnen und falls vorhanden **Aktionen → Moodle** nutzen.\n6. Stundenplan unter **Meine Termine** prüfen.\n7. Bei Bedarf separat über **Prüfungsanmeldung** zu Prüfungen anmelden.\n8. Noten unter **Meine Prüfungsleistungen**, Dokumente unter **Meine Bestätigungen** finden.\n9. Optional den Bibliothekszugang in **Meine Einstellungen** prüfen.",
+        "ru": "Полезный список на первую неделю:\n1. Проверьте программу обучения в **Meine Visitenkarte**.\n2. Там же самостоятельно покажите пароль Wi-Fi и не передавайте его другим.\n3. Изучите актуальный учебный план.\n4. Проверьте компоненты курсов и запишитесь самостоятельно через **LV Anmeldung**.\n5. Откройте **Meine LVs** и при наличии перейдите через **Aktionen → Moodle**.\n6. Проверьте расписание в **Meine Termine**.\n7. Если нужно, отдельно зарегистрируйтесь на экзамены через **Prüfungsanmeldung**.\n8. Оценки смотрите в **Meine Prüfungsleistungen**, официальные документы — в **Meine Bestätigungen**.\n9. При желании проверьте регистрацию библиотечного доступа в **Meine Einstellungen**."
+      }
+    },
+    {
+      "id": "activity-residence",
+      "routeIds": [
+        "activity"
+      ],
+      "triggers": [
+        "16 ects",
+        "16 credits",
+        "residence permit",
+        "residence renewal",
+        "student visa",
+        "immigration",
+        "aufenthaltstitel",
+        "studienerfolg",
+        "вид на жительство",
+        "продление внж",
+        "миграци"
+      ],
+      "answer": {
+        "en": "**Meine Prüfungsaktivität** shows academic activity and credits by academic year. The portal's annual 16-ECTS reference and an immigration or residence-permit requirement may be separate rules. Check the current official requirements for your exact situation; this guide is not a legal assessment.",
+        "de": "**Meine Prüfungsaktivität** zeigt Studienaktivität und Credits pro Studienjahr. Der jährliche 16-ECTS-Hinweis im Portal und eine aufenthaltsrechtliche Vorgabe können unterschiedliche Regeln sein. Prüfe die aktuellen offiziellen Anforderungen für deinen Fall; dies ist keine Rechtsberatung.",
+        "ru": "**Meine Prüfungsaktivität** показывает учебную активность и кредиты по годам. Порог 16 ECTS в портале и требование для продления ВНЖ могут быть разными правилами. Проверьте актуальные официальные требования именно для вашей ситуации; это не юридическая оценка."
+      }
+    }
+  ]
+}

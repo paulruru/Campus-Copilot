@@ -1,0 +1,39 @@
+{
+  "portalOrigin": "https://campus.aau.at",
+  "lastChecked": "2026-11-28",
+  "observations": [
+    {
+      "url": "https://campus.aau.at/",
+      "purpose": "Campus portal entry point",
+      "observation": "Anonymous access redirected to /my.logout.php3?errorcode=19 and returned no readable page content in the public web environment.",
+      "status": "verified-public-observation",
+      "source": "Direct public URL inspection",
+      "authenticated": false
+    },
+    {
+      "url": "https://campus.aau.at/sp/ctl/portal/aktuelles",
+      "purpose": "Logged-in student portal landing page",
+      "observation": "The visible page is composed with same-origin embedded frames. It contains an upcoming examinations section and a student navigation panel. Visible labels include Meine LVs, Meine Prüfungen, Meine Termine, Meine Prüfungsleistungen, Meine Anträge, LV Anmeldung, Prüfungsanmeldung, and Fachprüfungstermine. No account-specific values are retained in this map.",
+      "status": "verified-visible-page-and-navigation-labels",
+      "source": "Read-only inspection of an already-authenticated browser session; no controls were clicked",
+      "authenticated": true
+    }
+  ],
+  "unverifiedAreas": [
+    "Student Cockpit link target and page contents",
+    "Course catalogue page contents and LV registration workflow",
+    "Student curriculum and academic progress page contents",
+    "Examination registration form and confirmation behavior",
+    "Timetable and transcript page contents",
+    "Course registration confirmation and outcome messages"
+  ],
+  "observedRelatedLinks": [
+    {
+      "label": "Student Cockpit",
+      "url": "https://student-cockpit.aau.at/dashboard",
+      "status": "link-visible-in-authenticated-portal; target-not-opened",
+      "automationAllowed": false
+    }
+  ],
+  "policy": "Add a workflow only after observing it in a real AAU session. Do not infer endpoints, labels, academic rules, deadlines, or outcomes from this map."
+}

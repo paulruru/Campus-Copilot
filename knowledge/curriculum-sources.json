@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "sourcePolicy": "local-first",
+  "inputDirectory": "knowledge/curricula/",
+  "indexCommand": "pnpm curricula:index",
+  "indexDirectory": "knowledge/curricula-index/",
+  "supportedProgrammes": [
+    { "key": "rai", "programme": "Robotics and Artificial Intelligence", "aliases": ["Robotics & AI", "Robotics and Artificial Intelligence", "RAI"] },
+    { "key": "ibec", "programme": "International Business and Economics", "aliases": ["IBEC"] },
+    { "key": "dmcc", "programme": "Digital Media, Culture, and Communication", "aliases": ["DMCC", "DMC²", "DMC2"] }
+  ],
+  "referenceExamples": [
+    {
+      "programme": "Robotics and Artificial Intelligence",
+      "kind": "example-only",
+      "url": "https://www.aau.at/wp-content/uploads/2022/02/Mitteilungsblatt-2021-2022-11-Beilage-2.pdf",
+      "verifiedForAllStudents": false,
+      "note": "Reference example only. It is not automatically downloaded, indexed, or selected for a student. Use the locally supplied PDF and verify version applicability and transitional provisions."
+    }
+  ],
+  "metadataSidecar": "Place a same-name .meta.json beside a PDF only when needed to record details supported by the source."
+}

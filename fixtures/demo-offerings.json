@@ -1,0 +1,76 @@
+{
+  "label": "SYNTHETIC DEMO DATA — not AAU course information",
+  "courses": [
+    {
+      "courseId": "DEMO-101",
+      "title": "Demo: Algorithms and Data Structures",
+      "ects": 6,
+      "required": true,
+      "registrationEligibility": "eligible",
+      "prerequisiteStatus": "met",
+      "groups": [
+        { "groupId": "A", "sessions": [
+          { "id": "alg-a-1", "weekdays": [0], "startDate": "2027-03-01", "endDate": "2027-06-30", "start": "10:00", "end": "12:00" },
+          { "id": "alg-a-2", "weekdays": [2], "startDate": "2027-03-01", "endDate": "2027-06-30", "start": "10:00", "end": "12:00" }
+        ] },
+        { "groupId": "B", "sessions": [
+          { "id": "alg-b-1", "weekdays": [1], "startDate": "2027-03-01", "endDate": "2027-06-30", "start": "12:00", "end": "14:00" },
+          { "id": "alg-b-2", "weekdays": [3], "startDate": "2027-03-01", "endDate": "2027-06-30", "start": "12:00", "end": "14:00" }
+        ] }
+      ],
+      "source": { "document": "Synthetic demo fixture", "observedAt": "2026-11-28T00:00:00Z", "evidence": "Hand-authored sample used only for local demo", "verified": false }
+    },
+    {
+      "courseId": "DEMO-202",
+      "title": "Demo: Database Systems",
+      "ects": 6,
+      "required": true,
+      "registrationEligibility": "eligible",
+      "prerequisiteStatus": "met",
+      "groups": [
+        { "groupId": "A", "sessions": [
+          { "id": "db-a-1", "weekdays": [1], "startDate": "2027-03-01", "endDate": "2027-06-30", "start": "10:00", "end": "12:00" },
+          { "id": "db-a-2", "weekdays": [3], "startDate": "2027-03-01", "endDate": "2027-06-30", "start": "14:00", "end": "16:00" }
+        ] },
+        { "groupId": "B", "sessions": [
+          { "id": "db-b-1", "weekdays": [0], "startDate": "2027-03-01", "endDate": "2027-06-30", "start": "12:00", "end": "14:00" },
+          { "id": "db-b-2", "weekdays": [2], "startDate": "2027-03-01", "endDate": "2027-06-30", "start": "12:00", "end": "14:00" }
+        ] }
+      ],
+      "source": { "document": "Synthetic demo fixture", "observedAt": "2026-11-28T00:00:00Z", "evidence": "Hand-authored sample used only for local demo", "verified": false }
+    },
+    {
+      "courseId": "DEMO-303",
+      "title": "Demo: Applied Data Lab",
+      "ects": 4,
+      "required": true,
+      "registrationEligibility": "eligible",
+      "prerequisiteStatus": "met",
+      "groups": [
+        { "groupId": "A", "sessions": [
+          { "id": "lab-a", "weekdays": [2], "startDate": "2027-03-01", "endDate": "2027-06-30", "start": "09:00", "end": "11:00" }
+        ] },
+        { "groupId": "B", "sessions": [
+          { "id": "lab-b-1", "weekdays": [4], "startDate": "2027-03-01", "endDate": "2027-06-30", "start": "10:00", "end": "12:00" },
+          { "id": "lab-b-2", "dates": ["2027-04-09", "2027-05-14"], "start": "10:00", "end": "12:00", "label": "Irregular lab dates" }
+        ] }
+      ],
+      "source": { "document": "Synthetic demo fixture", "observedAt": "2026-11-28T00:00:00Z", "evidence": "Hand-authored sample used only for local demo", "verified": false }
+    },
+    {
+      "courseId": "DEMO-404",
+      "title": "Demo: Human-Computer Interaction",
+      "ects": 4,
+      "required": false,
+      "registrationEligibility": "eligible",
+      "prerequisiteStatus": "met",
+      "groups": [
+        { "groupId": "A", "sessions": [
+          { "id": "hci-a-1", "weekdays": [1], "startDate": "2027-03-01", "endDate": "2027-06-30", "start": "14:00", "end": "16:00" },
+          { "id": "hci-a-2", "dates": ["2027-04-16", "2027-05-21"], "start": "10:00", "end": "12:00", "label": "Workshop dates" }
+        ] }
+      ],
+      "source": { "document": "Synthetic demo fixture", "observedAt": "2026-11-28T00:00:00Z", "evidence": "Hand-authored sample used only for local demo", "verified": false }
+    }
+  ]
+}

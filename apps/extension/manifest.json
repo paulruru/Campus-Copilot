@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Campus Copilot",
+  "version": "0.1.0",
+  "description": "A knowledge-based AAU student guide and read-only semester planner.",
+  "permissions": ["sidePanel", "storage", "tabs"],
+  "host_permissions": [
+    "https://campus.aau.at/*",
+    "http://127.0.0.1:4317/*"
+  ],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_title": "Open Campus Copilot" },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "content_scripts": [
+    {
+      "matches": ["https://campus.aau.at/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
